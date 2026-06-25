@@ -1,0 +1,19 @@
+[project]
+name = "resume-optimizer-agent-skill"
+version = "0.1.0"
+description = "Local-first resume diagnosis and optimization agent skill with transparent scoring and HTML reports."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sixing (Miles) Liu", email = "lanepaige247@gmail.com" }]
+keywords = ["resume", "resume-optimizer", "ats", "job-search", "agent-skill", "python", "local-first"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]
+
+[tool.pytest.ini_options]
+addopts = ["--import-mode=importlib"]

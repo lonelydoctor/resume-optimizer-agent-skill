@@ -1,0 +1,2822 @@
+# ===========================================================================
+# 模板分层说明（如实标注，不夸大覆盖度）
+# ---------------------------------------------------------------------------
+# 每个条目带三个轻量溯源字段：
+#   depth:         deep     = 深度 playbook，含丰富 must_have_metrics、多组
+#                            keyword_clusters、按岗位定制的 anti_patterns 与 rewrite_tone；
+#                  skeleton = 扩展骨架，覆盖更多岗位名，但 anti_patterns 多为共用的
+#                            6 条通用反模式、rewrite_tone 为同一句式模板，
+#                            keyword_clusters/metrics 较精简。用法上仍可驱动改写，
+#                            但深度不及 deep 档，必要时结合 JD 与 template-samples.json 补充。
+#   confidence:    high / medium —— 对该条目内容贴合真实岗位标准的把握程度。
+#   last_reviewed: 人工/作者最近一次校对该条目的日期（YYYY-MM-DD）。
+#
+# 现状：TPL_001–TPL_012 为 deep 档（按行业族群精编）；
+#       TPL_013–TPL_063 为 skeleton 档（岗位细分扩展，多条共用同一套
+#       anti_patterns 与 rewrite_tone 句式）。如实标注，便于使用方判断可信度。
+# ===========================================================================
+- template_code: TPL_001
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: backend_dev
+  industry_name: 技术
+  role_family: 后端开发
+  recommended_layouts:
+  - 单栏ATS
+  - 突出技能
+  - 双栏
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 代码质量缺陷率
+  - 系统性能提升百分比
+  - 响应时间下降毫秒数
+  - 服务可用性百分比
+  - 并发用户数量
+  - 项目交付周期缩短天数
+  - 故障恢复时间
+  - 代码覆盖率
+  - 日活跃用户增长率
+  - 业务转化率提升
+  - 部署频次
+  - 团队规模/指导人数
+  keyword_clusters:
+  - - Java
+    - Python
+    - C++
+    - Go
+    - Kotlin
+    - Rust
+    - Scala
+    - PHP
+  - - Spring
+    - Spring Boot
+    - MyBatis
+    - Django
+    - Flask
+    - RPC
+    - 微服务
+    - RESTful
+  - - 高并发
+    - 分布式
+    - 缓存
+    - 消息队列
+    - 服务网关
+    - 事务
+    - 锁机制
+    - 性能优化
+  - - MySQL
+    - PostgreSQL
+    - Redis
+    - MongoDB
+    - Linux
+    - Docker
+    - Kubernetes
+    - CI/CD
+  anti_patterns:
+  - 未提供性能数据
+  - 仅罗列技术名词无应用场景
+  - 效果描述模糊
+  - 工作经历与项目重复
+  - 没有团队协作说明
+  - 缺乏业务价值
+  - 复制职位描述
+  - 源码泄露或敏感信息
+  - 无故夸大成果
+  - 忽略系统架构设计
+  rewrite_tone: 用客观简洁的语言描述技术挑战与改进，用数据支撑成果，强调系统稳定性与性能优化。
+- template_code: TPL_002
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: frontend_dev
+  industry_name: 技术
+  role_family: 前端开发
+  recommended_layouts:
+  - 双栏
+  - 突出技能
+  - 突出项目
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 技能掌握
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 首屏加载时间
+  - 页面渲染速度
+  - 组件复用率
+  - 用户留存率
+  - 功能点击率
+  - Bug修复数量
+  - 代码覆盖率
+  - 网站访问量UV
+  - 浏览转化率
+  - 移动端适配比例
+  - 性能提升百分比
+  - 跨浏览器兼容数
+  keyword_clusters:
+  - - HTML5
+    - CSS3
+    - JavaScript
+    - TypeScript
+    - ES6
+    - JSX
+    - SASS
+    - Less
+  - - Vue
+    - React
+    - Angular
+    - jQuery
+    - Node.js
+    - Webpack
+    - Vite
+    - Babel
+  - - 响应式
+    - 组件化
+    - 前端工程化
+    - 性能优化
+    - UI/UX
+    - SSR
+    - PWA
+    - Web安全
+  - - Git
+    - npm
+    - Yarn
+    - CI/CD
+    - Selenium
+    - Jest
+    - ESLint
+    - WebSocket
+  anti_patterns:
+  - 技能堆砌无熟练度
+  - 忽略用户体验
+  - 描述仅限于切图
+  - 没有性能优化数据
+  - 缺乏跨端适配
+  - 忽视协作工具
+  - 重复任务描述
+  - 未提及框架版本
+  - 过度使用图形妨碍ATS
+  - 语言冗长不突出重点
+  rewrite_tone: 强调用户体验和交互效果，突出前端工程化能力，用实际数据说明性能和业务提升。
+- template_code: TPL_003
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: algo_eng
+  industry_name: 技术
+  role_family: 算法/人工智能
+  recommended_layouts:
+  - 突出技能
+  - 单栏ATS
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 科研成果
+  - 教育经历
+  must_have_metrics:
+  - 模型准确率提升
+  - 召回率/精确率
+  - AUC/ROC值
+  - 推理延迟
+  - 训练时间
+  - 数据集规模
+  - 算法创新点数
+  - 用户转化率提升
+  - 推荐点击率
+  - 错误率降低幅度
+  - 发表论文数量
+  - 带领团队人数
+  keyword_clusters:
+  - - 机器学习
+    - 深度学习
+    - 强化学习
+    - NLP
+    - CV
+    - 推荐系统
+    - 搜索排序
+    - 图神经网络
+  - - TensorFlow
+    - PyTorch
+    - Keras
+    - Sklearn
+    - XGBoost
+    - LightGBM
+    - ONNX
+    - Caffe
+  - - 数据预处理
+    - 特征工程
+    - 模型调参
+    - 分布式训练
+    - GPU加速
+    - AutoML
+    - A/B测试
+    - 蒙特卡洛
+  - - Python
+    - C++
+    - CUDA
+    - Spark
+    - Hadoop
+    - SQL
+    - TensorRT
+    - 论文发表
+  anti_patterns:
+  - 只列举算法名不说明应用
+  - 缺乏指标提升数据
+  - 无科研成果或竞赛
+  - 不写工程化落地
+  - 忽略团队协作
+  - 多个模型混淆不清
+  - 过度夸大个人贡献
+  - 不提数据规模
+  - 忽视评估指标
+  - 无学习能力体现
+  rewrite_tone: 既要展示理论深度又要体现工程落地，用定量指标和实际应用场景来论证算法价值。
+- template_code: TPL_004
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: design
+  industry_name: 设计
+  role_family: 视觉/UI/交互
+  recommended_layouts:
+  - 双栏
+  - 突出项目
+  - 突出作品
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 作品展示
+  - 工作经历
+  - 项目经历
+  - 技能工具
+  - 教育经历
+  must_have_metrics:
+  - 作品数量
+  - 获奖次数
+  - 用户满意度提升
+  - 页面跳出率降低
+  - 交互效率提升
+  - 品牌曝光量
+  - 视觉设计评分
+  - 用户留存率
+  - A/B测试结果
+  - 参与设计的产品上线次数
+  - 团队协作项目数
+  - 工具熟练度
+  keyword_clusters:
+  - - Photoshop
+    - Illustrator
+    - Sketch
+    - Figma
+    - Axure
+    - Adobe XD
+    - Procreate
+    - Cinema 4D
+  - - 色彩搭配
+    - 视觉规范
+    - 排版设计
+    - 组件库
+    - 交互流程
+    - 用户研究
+    - 情感化设计
+    - 无障碍设计
+  - - 品牌设计
+    - 平面设计
+    - UI设计
+    - UX研究
+    - 原型制作
+    - 竞品分析
+    - 设计系统
+    - 可用性测试
+  - - 海报
+    - App界面
+    - 插画
+    - 动效
+    - 3D建模
+    - Icon设计
+    - 用户故事
+    - 设计趋势
+  anti_patterns:
+  - 无作品展示
+  - 忽视设计目标
+  - 只罗列工具不说明应用
+  - 缺乏用户数据
+  - 作品描述冗长
+  - 不提供链接或二维码
+  - 忽视团队协作
+  - 夸大个人风格
+  - 未提及设计迭代
+  - 作品与岗位不相关
+  rewrite_tone: 突出视觉创意与用户体验，用简洁语句结合图示呈现作品和指标，避免过度修饰。
+- template_code: TPL_005
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: marketing
+  industry_name: 市场
+  role_family: 营销/公关
+  recommended_layouts:
+  - 单栏ATS
+  - 双栏
+  - 突出项目
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 核心技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 市场份额提升
+  - 品牌曝光量
+  - 活动参与人数
+  - 销售增长率
+  - 客户转化率
+  - 媒体报道数量
+  - ROI回报率
+  - 营销费用节约
+  - 粉丝增长数
+  - 开放率/点击率
+  - 线索转化率
+  - 用户满意度提升
+  keyword_clusters:
+  - - 市场调研
+    - 品牌推广
+    - 活动策划
+    - 数据分析
+    - 市场洞察
+    - 用户画像
+    - 竞争分析
+    - SWOT
+  - - SEO
+    - SEM
+    - 信息流
+    - 社交媒体
+    - KOL
+    - KOC
+    - 内容营销
+    - 广告投放
+  - - 品牌公关
+    - 危机管理
+    - 新闻稿
+    - 媒体关系
+    - 公共事务
+    - 舆情监测
+    - 整合传播
+    - 媒介策略
+  - - 创意策划
+    - 营销漏斗
+    - 用户增长
+    - 留存率
+    - A/B测试
+    - 付费推广
+    - CRM
+    - 转化优化
+  anti_patterns:
+  - 活动描述无数据
+  - 混淆SEO与SEM
+  - 缺乏创意说明
+  - 忽视预算和ROI
+  - 只罗列渠道不提策略
+  - 缺乏用户洞察
+  - 无团队协作说明
+  - 夸大个人贡献
+  - 忽略传播效果
+  - 语句空泛
+  rewrite_tone: 以数据驱动呈现市场活动效果，突出创意与执行策略，语言专业但通俗易懂。
+- template_code: TPL_006
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: sales
+  industry_name: 销售
+  role_family: 客户开发/渠道/服务
+  recommended_layouts:
+  - 单栏ATS
+  - 双栏
+  - 突出项目
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 工作经历
+  - 管理经验
+  - 项目/客户案例
+  - 教育经历
+  must_have_metrics:
+  - 销售额
+  - 客户增长数量
+  - 客户满意度
+  - 单均订单金额
+  - 签约率
+  - 续签率
+  - 回款率
+  - 渠道数量
+  - 市场占有率
+  - 团队业绩增长
+  - 拜访次数
+  - 客户反馈得分
+  keyword_clusters:
+  - - 客户开发
+    - 渠道管理
+    - 销售谈判
+    - 签单
+    - 跟进
+    - 售后服务
+    - CRM系统
+    - 市场分析
+  - - 团队管理
+    - 目标制定
+    - 销售策略
+    - KPI
+    - 培训辅导
+    - 激励机制
+    - 招聘
+    - 绩效评估
+  - - 大客户管理
+    - 合同谈判
+    - 行业解决方案
+    - 关系维护
+    - 增值服务
+    - 续签
+    - 客户生命周期
+    - 顾问式销售
+  - - 电话客服
+    - 投诉处理
+    - 服务满意度
+    - 回访
+    - 呼叫中心
+    - 服务规范
+    - CRM
+    - 解决率
+  anti_patterns:
+  - 只谈日常职责无业绩
+  - 数据缺失或夸大
+  - 忽视客户需求
+  - 无团队合作
+  - 描述杂乱无结构
+  - 客户名单泄露
+  - 无营销策略
+  - 混淆岗位职责
+  - 使用过多术语
+  - 工作与职位不符
+  rewrite_tone: 强调业绩和客户价值，用量化指标呈现成绩，并说明沟通与团队协作。
+- template_code: TPL_007
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: finance
+  industry_name: 金融
+  role_family: 投资/并购/财富管理/交易
+  recommended_layouts:
+  - 单栏ATS
+  - 突出项目
+  - 双栏
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  - 资格证书
+  must_have_metrics:
+  - 投资金额
+  - IRR收益率
+  - ROI回报率
+  - 投资项目数量
+  - 估值差异
+  - 交易金额
+  - 并购协同效应
+  - 客户资产规模
+  - 收益率提升
+  - 风险控制比例
+  - 项目退出回报
+  - 合规检查次数
+  keyword_clusters:
+  - - 行业研究
+    - 财务分析
+    - 项目尽调
+    - 估值模型
+    - 投后管理
+    - 行业趋势
+    - 审慎调查
+    - 风险评估
+  - - 并购
+    - 交易结构
+    - 协同效应
+    - 融资
+    - 谈判
+    - 法律合规
+    - 跨境并购
+    - 整合
+  - - 理财顾问
+    - 资产配置
+    - 风险控制
+    - 基金组合
+    - 税务筹划
+    - 财富传承
+    - 高净值客户
+    - 客户关系
+  - - 交易系统
+    - 高频交易
+    - 量化策略
+    - 风险模型
+    - 技术分析
+    - 基本面分析
+    - 止损
+    - 数据监控
+  anti_patterns:
+  - 未提供投资回报数据
+  - 忽略风险与合规
+  - 缺乏尽调流程
+  - 无财务模型说明
+  - 只列交易金额无背景
+  - 将团队成果归为个人
+  - 信息敏感度不足
+  - 行业术语使用错误
+  - 忽略客户需求
+  - 工作内容与岗位不符
+  rewrite_tone: 用专业语言呈现项目和交易过程，强调数据、合规和风险控制，保持客观。
+- template_code: TPL_008
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: construction
+  industry_name: 房地产/建筑
+  role_family: 建筑设计/施工/造价/材料
+  recommended_layouts:
+  - 双栏
+  - 突出项目
+  - 单栏ATS
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 项目/作品
+  - 工作经历
+  - 专业技能
+  - 教育经历
+  - 资格证书
+  must_have_metrics:
+  - 项目数量
+  - 建筑面积
+  - 合同金额
+  - 成本节约百分比
+  - 工期缩短天数
+  - 材料采购金额
+  - 质量验收合格率
+  - 安全事故率
+  - 客户满意度
+  - 投标中标率
+  - BIM应用深度
+  - 团队管理人数
+  keyword_clusters:
+  - - 建筑设计
+    - CAD
+    - BIM
+    - Revit
+    - SketchUp
+    - AutoCAD
+    - 施工图
+    - 可持续设计
+  - - 施工管理
+    - 进度控制
+    - 安全管理
+    - 质量管理
+    - 预算控制
+    - 招投标
+    - 合同管理
+    - 验收
+  - - 造价预算
+    - 结算审核
+    - 材料采购
+    - 供应商管理
+    - 成本测算
+    - 招标控制价
+    - 定额规范
+    - 审计
+  - - 材料管理
+    - 库存控制
+    - 供应链
+    - 验收
+    - ERP系统
+    - 成本节约
+    - 供应商谈判
+    - 库存周转
+  anti_patterns:
+  - 没有项目规模数据
+  - 忽视安全与质量
+  - 没有成本或工期控制指标
+  - 只列软件名称
+  - 缺乏规范意识
+  - 无团队协作
+  - 照搬职位描述
+  - 项目描述杂乱
+  - 忽视资格证
+  - 信息过于简陋
+  rewrite_tone: 突出工程规模与管理成果，强调规范、成本和安全控制，用表格或列表呈现关键数据。
+- template_code: TPL_009
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: product
+  industry_name: 产品
+  role_family: 产品经理/策划
+  recommended_layouts:
+  - 单栏ATS
+  - 双栏
+  - 突出项目
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 核心能力
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  - 技能掌握
+  must_have_metrics:
+  - 日活跃用户增长
+  - 留存率提升
+  - 转化率提升
+  - 功能上线数量
+  - GMV或流水增长
+  - 需求完成度
+  - 版本迭代次数
+  - 用户满意度
+  - 团队协作人数
+  - 项目周期缩短
+  - 用户反馈数
+  - 业务指标达成率
+  keyword_clusters:
+  - - 需求分析
+    - 用户调研
+    - 原型设计
+    - 竞品分析
+    - 产品规划
+    - MVP
+    - 产品迭代
+    - 数据分析
+  - - 电商平台
+    - 交易链路
+    - 订单系统
+    - 支付
+    - 会员体系
+    - 营销活动
+    - 物流
+    - 用户增长
+  - - 数据驱动
+    - 指标体系
+    - A/B测试
+    - 用户画像
+    - 推荐系统
+    - BI报表
+    - SQL
+    - Tableau
+  - - AI产品
+    - NLP
+    - CV
+    - 推荐算法
+    - 模型评估
+    - API对接
+    - 算法产品化
+    - 测试验证
+  anti_patterns:
+  - 不提业务指标
+  - 忽视用户反馈
+  - 不写迭代过程
+  - 与技术团队脱节
+  - 项目描述无背景
+  - 缺乏数据分析
+  - 只描述任务不讲决策
+  - 无跨部门沟通
+  - 夸大个人作用
+  - 忽视失败反思
+  rewrite_tone: 以用户痛点为切入，清晰阐述产品决策过程，用指标展示业务成果，强调跨团队协作。
+- template_code: TPL_010
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: operations
+  industry_name: 运营
+  role_family: 新媒体/电商/内容/业务
+  recommended_layouts:
+  - 单栏ATS
+  - 双栏
+  - 突出项目
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 核心指标
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 粉丝增长
+  - 阅读量/播放量
+  - 社群活跃度
+  - 转化率
+  - GMV
+  - 客单价
+  - 活动曝光量
+  - 用户留存率
+  - 客服响应率
+  - 成本降低百分比
+  - 平台规则违规次数
+  - 执行项目数量
+  keyword_clusters:
+  - - 新媒体运营
+    - 内容策划
+    - 用户增长
+    - 粉丝互动
+    - 数据分析
+    - 热点事件
+    - 社群运营
+    - 平台规则
+  - - 电商运营
+    - GMV
+    - 转化率
+    - 促销活动
+    - 店铺装修
+    - 直播带货
+    - 供应链协调
+    - 退货率
+  - - 内容运营
+    - 内容战略
+    - 用户增长
+    - 付费转化
+    - UGC
+    - PGC
+    - 内容矩阵
+    - 团队管理
+  - - 业务流程
+    - 流程优化
+    - 数据报告
+    - 跨部门协作
+    - 成本控制
+    - 供应商管理
+    - 运营分析
+    - 效率提升
+  anti_patterns:
+  - 缺乏数据
+  - 活动案例无效果
+  - 只写执行不讲策划
+  - 忽视用户反馈
+  - 不懂平台政策
+  - 无供应链协同
+  - 工作重复无创新
+  - 数据表格过于复杂
+  - 用词口水化
+  - 忽略团队管理
+  rewrite_tone: 用清晰结构描述运营策略和执行结果，强调数据分析和用户增长，语言简明有条理。
+- template_code: TPL_011
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: gaming
+  industry_name: 娱乐/游戏
+  role_family: 游戏策划/制作
+  recommended_layouts:
+  - 突出项目
+  - 双栏
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 核心项目
+  - 工作经历
+  - 教育经历
+  must_have_metrics:
+  - 日活跃用户
+  - 关卡完成率
+  - 留存率
+  - 付费率
+  - 总流水
+  - 玩家反馈评分
+  - 策划文档数量
+  - 版本迭代次数
+  - 创意提案采纳率
+  - 优化Bug数
+  - 团队协作人数
+  - 项目上线时间
+  keyword_clusters:
+  - - 玩法设计
+    - 关卡策划
+    - 数值平衡
+    - 世界观构建
+    - 创意设计
+    - 任务系统
+    - 剧情设计
+    - 用户体验
+  - - Unity
+    - Unreal
+    - Cocos
+    - 游戏引擎
+    - 脚本语言
+    - 版本控制
+    - Proto
+    - 交互逻辑
+  - - DAU
+    - 留存率
+    - ARPU
+    - ARPPU
+    - GMV
+    - 充值率
+    - 用户反馈
+    - 数据分析
+  - - 团队协作
+    - 跨部门沟通
+    - 美术资源
+    - 音效
+    - 动画
+    - 测试
+    - 运营合作
+    - 上线发布
+  anti_patterns:
+  - 只描述创意没有数据
+  - 缺乏玩家反馈
+  - 无迭代过程
+  - 混淆设计和开发职责
+  - 忽视商业指标
+  - 不提团队合作
+  - 忽略版权或合规
+  - 无测试反馈
+  - 描述太抽象
+  - 夸大个人贡献
+  rewrite_tone: 结合创意与商业数据阐述游戏策划贡献，突出团队协作与玩家反馈，语言富有逻辑。
+- template_code: TPL_012
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: customer_service
+  industry_name: 服务
+  role_family: 客服/支持
+  recommended_layouts:
+  - 单栏ATS
+  - 突出项目
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  - 证书
+  must_have_metrics:
+  - 客户满意度
+  - 通话处理时长
+  - 解决率
+  - 投诉率
+  - 回访次数
+  - 坏评率下降
+  - 服务质量评分
+  - 平均处理工单
+  - 培训时长
+  - 团队协作次数
+  - 技能提升课程数量
+  - 流失率降低
+  keyword_clusters:
+  - - 客户服务
+    - 电话客服
+    - 投诉处理
+    - 回访
+    - 服务满意度
+    - CRM系统
+    - 服务流程
+    - 倾听技巧
+  - - 沟通技巧
+    - 同理心
+    - 客户需求挖掘
+    - 问题解决
+    - 服务规范
+    - 接待礼仪
+    - 培训
+    - 反馈
+  - - 团队协作
+    - 知识库
+    - 工单系统
+    - 销售支持
+    - 新人辅导
+    - 流程优化
+    - 数据分析
+    - 质量监控
+  - - 合规
+    - 反欺诈
+    - 隐私保护
+    - 记录管理
+    - 安全培训
+    - 服务标准
+    - 监督检查
+    - 政策遵从
+  anti_patterns:
+  - 没有具体服务指标
+  - 回避投诉处理
+  - 忽略培训或自我提升
+  - 只列基本职责
+  - 过度使用口语化
+  - 不提合规与隐私
+  - 缺乏团队协作
+  - 无数据支撑
+  - 夸大解决率
+  - 描述冗长无层次
+  rewrite_tone: 用数据展示服务成效，突出耐心和解决问题的能力，并说明学习与规范意识，语言简洁。
+- template_code: TPL_013
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: tech_java开发工程师
+  industry_name: 技术
+  role_family: Java开发工程师
+  recommended_layouts:
+  - tech_stack_first
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - QPS提升
+  - 响应时间优化
+  - 系统可用性
+  - 代码覆盖率
+  - bug修复率
+  keyword_clusters:
+  - - Java
+    - Spring
+    - SpringBoot
+    - MySQL
+  - - Redis
+    - 微服务
+    - 高并发
+    - 分布式
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出技术栈深度和项目经验，用数据量化成果，强调对业务的理解。
+- template_code: TPL_014
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: tech_前端开发工程师
+  industry_name: 技术
+  role_family: 前端开发工程师
+  recommended_layouts:
+  - tech_stack_first
+  - creative_portfolio
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 首屏加载时间
+  - 用户转化率
+  - 代码复用率
+  - 页面性能分数
+  keyword_clusters:
+  - - JavaScript
+    - Vue
+    - React
+    - TypeScript
+  - - HTML5
+    - CSS3
+    - Webpack
+    - 性能优化
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出前端技术栈和用户体验，用数据量化成果，强调对业务的理解。
+- template_code: TPL_015
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: tech_python开发工程师
+  industry_name: 技术
+  role_family: Python开发工程师
+  recommended_layouts:
+  - tech_stack_first
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 处理数据量
+  - 自动化效率
+  - API响应时间
+  - 准确率提升
+  keyword_clusters:
+  - - Python
+    - Django
+    - Flask
+    - 爬虫
+  - - 数据分析
+    - 机器学习
+    - 自动化脚本
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出Python生态和数据处理，用数据量化成果，强调对业务的理解。
+- template_code: TPL_016
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: tech_测试工程师
+  industry_name: 技术
+  role_family: 测试工程师
+  recommended_layouts:
+  - tech_stack_first
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 测试覆盖率
+  - 缺陷发现率
+  - 自动化比例
+  - 上线质量
+  keyword_clusters:
+  - - 测试用例设计
+    - 自动化测试
+    - Selenium
+    - Appium
+  - - 性能测试
+    - JMeter
+    - 缺陷跟踪
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出测试方法论和自动化测试，用数据量化成果，强调对业务的理解。
+- template_code: TPL_017
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: tech_运维工程师_sre
+  industry_name: 技术
+  role_family: 运维工程师/SRE
+  recommended_layouts:
+  - tech_stack_first
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 系统可用性
+  - 故障恢复时间
+  - 自动化比例
+  - 成本节约
+  keyword_clusters:
+  - - Linux
+    - Docker
+    - Kubernetes
+    - CI/CD
+  - - 监控
+    - Shell
+    - 云平台
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出系统稳定性和自动化运维，用数据量化成果，强调对业务的理解。
+- template_code: TPL_018
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: tech_数据分析师
+  industry_name: 技术
+  role_family: 数据分析师
+  recommended_layouts:
+  - single_column_ats
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 业务增长
+  - 效率提升
+  - 准确率
+  - 报告影响力
+  keyword_clusters:
+  - - SQL
+    - Python
+    - Excel
+    - Tableau
+  - - 统计学
+    - A/B测试
+    - 数据挖掘
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出数据处理能力和业务洞察，用数据量化成果，强调对业务的理解。
+- template_code: TPL_019
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: tech_产品经理
+  industry_name: 技术
+  role_family: 产品经理
+  recommended_layouts:
+  - modern_two_column
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 用户增长
+  - 功能使用率
+  - 收入提升
+  - 项目交付率
+  keyword_clusters:
+  - - 需求分析
+    - 原型设计
+    - 用户研究
+    - 数据分析
+  - - 项目管理
+    - 敏捷开发
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出产品思维和需求分析，用数据量化成果，强调对业务的理解。
+- template_code: TPL_020
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: tech_算法工程师
+  industry_name: 技术
+  role_family: 算法工程师
+  recommended_layouts:
+  - tech_stack_first
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 模型准确率
+  - 推理速度
+  - 业务指标提升
+  - 论文/专利
+  keyword_clusters:
+  - - 机器学习
+    - 深度学习
+    - NLP
+    - CV
+  - - 推荐系统
+    - Python
+    - TensorFlow
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出算法设计和模型优化，用数据量化成果，强调对业务的理解。
+- template_code: TPL_021
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: tech_android开发工程师
+  industry_name: 技术
+  role_family: Android开发工程师
+  recommended_layouts:
+  - tech_stack_first
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 日活用户
+  - 崩溃率
+  - 启动时间
+  - App评分
+  keyword_clusters:
+  - - Android
+    - Kotlin
+    - Java
+    - MVVM
+  - - Jetpack
+    - 性能优化
+    - 自定义View
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出Android技术栈和App开发，用数据量化成果，强调对业务的理解。
+- template_code: TPL_022
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: tech_ios开发工程师
+  industry_name: 技术
+  role_family: iOS开发工程师
+  recommended_layouts:
+  - tech_stack_first
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 下载量
+  - 用户评分
+  - 性能指标
+  - 审核通过率
+  keyword_clusters:
+  - - iOS
+    - Swift
+    - Objective-C
+    - UIKit
+  - - SwiftUI
+    - Xcode
+    - AppStore
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出iOS开发和Swift/ObjC，用数据量化成果，强调对业务的理解。
+- template_code: TPL_023
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: design_ui设计师
+  industry_name: 设计
+  role_family: UI设计师
+  recommended_layouts:
+  - creative_portfolio
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 设计稿产出
+  - 用户满意度
+  - 转化率提升
+  - 设计一致性
+  keyword_clusters:
+  - - UI设计
+    - Figma
+    - Sketch
+    - 设计系统
+  - - 用户体验
+    - 交互设计
+    - 视觉规范
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出界面设计和用户体验，用数据量化成果，强调对业务的理解。
+- template_code: TPL_024
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: design_平面设计师
+  industry_name: 设计
+  role_family: 平面设计师
+  recommended_layouts:
+  - creative_portfolio
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 项目数量
+  - 客户满意度
+  - 获奖情况
+  - 品牌曝光
+  keyword_clusters:
+  - - Photoshop
+    - Illustrator
+    - 品牌设计
+    - 视觉传达
+  - - 排版设计
+    - 色彩搭配
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出视觉创意和品牌设计，用数据量化成果，强调对业务的理解。
+- template_code: TPL_025
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: design_交互设计师
+  industry_name: 设计
+  role_family: 交互设计师
+  recommended_layouts:
+  - modern_two_column
+  - creative_portfolio
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 用户体验指标
+  - 任务完成率
+  - 用户满意度
+  - 设计迭代次数
+  keyword_clusters:
+  - - 交互设计
+    - 用户研究
+    - 原型制作
+    - Axure
+  - - Figma
+    - 可用性测试
+    - 信息架构
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出交互逻辑和用户研究，用数据量化成果，强调对业务的理解。
+- template_code: TPL_026
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: design_视觉设计师
+  industry_name: 设计
+  role_family: 视觉设计师
+  recommended_layouts:
+  - creative_portfolio
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 设计作品数
+  - 品牌一致性
+  - 视觉冲击力
+  - 市场反馈
+  keyword_clusters:
+  - - 视觉设计
+    - 品牌调性
+    - 创意执行
+    - 视觉规范
+  - - PS
+    - AI
+    - C4D
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出视觉风格和品牌调性，用数据量化成果，强调对业务的理解。
+- template_code: TPL_027
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: design_3d设计师
+  industry_name: 设计
+  role_family: 3D设计师
+  recommended_layouts:
+  - creative_portfolio
+  - tech_stack_first
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 模型精度
+  - 渲染效率
+  - 项目完成数
+  - 资产复用率
+  keyword_clusters:
+  - - 3D建模
+    - 渲染
+    - Maya
+    - 3ds Max
+  - - Blender
+    - 材质
+    - 灯光
+    - 动画
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出3D建模和渲染技术，用数据量化成果，强调对业务的理解。
+- template_code: TPL_028
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: marketing_新媒体运营
+  industry_name: 运营市场
+  role_family: 新媒体运营
+  recommended_layouts:
+  - creative_portfolio
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 粉丝增长
+  - 阅读量
+  - 互动率
+  - 转化率
+  keyword_clusters:
+  - - 内容运营
+    - 微信/微博/抖音
+    - 用户增长
+    - 数据分析
+  - - 热点追踪
+    - 文案策划
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出内容策划和平台运营，用数据量化成果，强调对业务的理解。
+- template_code: TPL_029
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: marketing_产品经理增长
+  industry_name: 运营市场
+  role_family: 产品经理(增长)
+  recommended_layouts:
+  - modern_two_column
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 用户增长
+  - 获客成本
+  - 留存率
+  - ROI
+  keyword_clusters:
+  - - 增长黑客
+    - 用户获取
+    - 留存优化
+    - A/B测试
+  - - 数据分析
+    - 渠道运营
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出增长策略和用户获取，用数据量化成果，强调对业务的理解。
+- template_code: TPL_030
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: marketing_市场营销专员
+  industry_name: 运营市场
+  role_family: 市场营销专员
+  recommended_layouts:
+  - modern_two_column
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 市场份额
+  - 品牌曝光
+  - 活动参与率
+  - 销售转化
+  keyword_clusters:
+  - - 营销策划
+    - 品牌推广
+    - 市场调研
+    - 活动执行
+  - - 公关传播
+    - 数字营销
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出营销策划和品牌推广，用数据量化成果，强调对业务的理解。
+- template_code: TPL_031
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: marketing_seo_sem专员
+  industry_name: 运营市场
+  role_family: SEO/SEM专员
+  recommended_layouts:
+  - tech_stack_first
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 排名提升
+  - 流量增长
+  - 转化率
+  - ROI
+  keyword_clusters:
+  - - SEO
+    - SEM
+    - 关键词优化
+    - 百度竞价
+  - - Google Ads
+    - 流量分析
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出搜索优化和关键词策略，用数据量化成果，强调对业务的理解。
+- template_code: TPL_032
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: marketing_电商运营
+  industry_name: 运营市场
+  role_family: 电商运营
+  recommended_layouts:
+  - modern_two_column
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - GMV
+  - 转化率
+  - 客单价
+  - 复购率
+  keyword_clusters:
+  - - 电商运营
+    - 淘宝/天猫/京东
+    - 流量运营
+    - 活动策划
+  - - 数据分析
+    - 商品管理
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出店铺运营和流量转化，用数据量化成果，强调对业务的理解。
+- template_code: TPL_033
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: marketing_品牌专员
+  industry_name: 运营市场
+  role_family: 品牌专员
+  recommended_layouts:
+  - creative_portfolio
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 品牌知名度
+  - 媒体曝光
+  - 品牌好感度
+  - 市场份额
+  keyword_clusters:
+  - - 品牌策划
+    - 品牌传播
+    - VI设计
+    - 公关活动
+  - - 舆情管理
+    - 品牌定位
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出品牌策划和品牌传播，用数据量化成果，强调对业务的理解。
+- template_code: TPL_034
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: marketing_社群运营
+  industry_name: 运营市场
+  role_family: 社群运营
+  recommended_layouts:
+  - creative_portfolio
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 社群规模
+  - 活跃度
+  - 转化率
+  - 用户LTV
+  keyword_clusters:
+  - - 社群运营
+    - 用户运营
+    - 活动策划
+    - 内容策划
+  - - 用户分层
+    - 私域流量
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出社群搭建和用户运营，用数据量化成果，强调对业务的理解。
+- template_code: TPL_035
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: sales_销售代表_专员
+  industry_name: 销售
+  role_family: 销售代表/专员
+  recommended_layouts:
+  - single_column_ats
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 销售额
+  - 客户数量
+  - 成单率
+  - 客户满意度
+  keyword_clusters:
+  - - 客户开发
+    - 销售技巧
+    - 商务谈判
+    - CRM
+  - - 客户维护
+    - 销售目标达成
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出客户开发和销售业绩，用数据量化成果，强调对业务的理解。
+- template_code: TPL_036
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: sales_大客户销售
+  industry_name: 销售
+  role_family: 大客户销售
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 大客户贡献
+  - 合同金额
+  - 续约率
+  - 客户满意度
+  keyword_clusters:
+  - - 大客户管理
+    - 商务谈判
+    - 解决方案销售
+    - 关系维护
+  - - 合同谈判
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出大客户开发和关系管理，用数据量化成果，强调对业务的理解。
+- template_code: TPL_037
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: sales_渠道销售
+  industry_name: 销售
+  role_family: 渠道销售
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 渠道数量
+  - 渠道销售额
+  - 覆盖率
+  - 渠道满意度
+  keyword_clusters:
+  - - 渠道开发
+    - 渠道管理
+    - 合作伙伴
+    - 销售目标
+  - - 区域管理
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出渠道开发和渠道管理，用数据量化成果，强调对业务的理解。
+- template_code: TPL_038
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: sales_销售经理
+  industry_name: 销售
+  role_family: 销售经理
+  recommended_layouts:
+  - single_column_ats
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 团队业绩
+  - 团队规模
+  - 业绩增长
+  - 客户增长
+  keyword_clusters:
+  - - 销售管理
+    - 团队管理
+    - 销售策略
+    - 目标管理
+  - - 客户拓展
+    - 绩效考核
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出团队管理和销售策略，用数据量化成果，强调对业务的理解。
+- template_code: TPL_039
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: finance_投资分析师
+  industry_name: 金融
+  role_family: 投资分析师
+  recommended_layouts:
+  - single_column_ats
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 项目收益率
+  - 投资建议准确率
+  - 研究覆盖率
+  - 模型精度
+  keyword_clusters:
+  - - 行业研究
+    - 财务分析
+    - 估值模型
+    - DCF
+  - - PE
+    - 投资分析
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出行业研究和财务分析，用数据量化成果，强调对业务的理解。
+- template_code: TPL_040
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: finance_风控专员
+  industry_name: 金融
+  role_family: 风控专员
+  recommended_layouts:
+  - single_column_ats
+  - tech_stack_first
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 风险识别率
+  - 欺诈检测率
+  - 损失降低
+  - 合规达标率
+  keyword_clusters:
+  - - 风险管理
+    - 信用评估
+    - 风控模型
+    - 反欺诈
+  - - 合规审查
+    - 数据分析
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出风险评估和信用分析，用数据量化成果，强调对业务的理解。
+- template_code: TPL_041
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: finance_基金经理助理
+  industry_name: 金融
+  role_family: 基金经理助理
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 组合收益率
+  - 夏普比率
+  - 最大回撤
+  - 业绩排名
+  keyword_clusters:
+  - - 投资研究
+    - 组合管理
+    - 业绩归因
+    - 风险控制
+  - - 资产配置
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出投资研究和组合管理，用数据量化成果，强调对业务的理解。
+- template_code: TPL_042
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: finance_银行客户经理
+  industry_name: 金融
+  role_family: 银行客户经理
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 客户数量
+  - 资产管理规模
+  - 产品销售
+  - 客户满意度
+  keyword_clusters:
+  - - 客户开发
+    - 产品营销
+    - 信贷管理
+    - 风险评估
+  - - 关系维护
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出客户开发和产品营销，用数据量化成果，强调对业务的理解。
+- template_code: TPL_043
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: finance_精算师
+  industry_name: 金融
+  role_family: 精算师
+  recommended_layouts:
+  - single_column_ats
+  - tech_stack_first
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 模型准确性
+  - 准备金充足率
+  - 产品定价偏差
+  - 考试进度
+  keyword_clusters:
+  - - 精算
+    - 风险模型
+    - 死亡率表
+    - 准备金
+  - - 产品定价
+    - 偿付能力
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出精算模型和风险评估，用数据量化成果，强调对业务的理解。
+- template_code: TPL_044
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: hr_招聘专员
+  industry_name: 人力资源
+  role_family: 招聘专员
+  recommended_layouts:
+  - modern_two_column
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 招聘完成率
+  - 到岗率
+  - 招聘周期
+  - 候选人满意度
+  keyword_clusters:
+  - - 招聘
+    - 面试
+    - 人才搜索
+    - 渠道管理
+  - - 雇主品牌
+    - 招聘数据
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出招聘交付和渠道管理，用数据量化成果，强调对业务的理解。
+- template_code: TPL_045
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: hr_hrbp
+  industry_name: 人力资源
+  role_family: HRBP
+  recommended_layouts:
+  - single_column_ats
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 员工满意度
+  - 人才保留率
+  - 绩效达成率
+  - 组织效能
+  keyword_clusters:
+  - - HRBP
+    - 业务伙伴
+    - 组织发展
+    - 绩效管理
+  - - 员工关系
+    - 人才盘点
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出业务理解和员工关系，用数据量化成果，强调对业务的理解。
+- template_code: TPL_046
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: hr_培训专员
+  industry_name: 人力资源
+  role_family: 培训专员
+  recommended_layouts:
+  - modern_two_column
+  - creative_portfolio
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 培训覆盖率
+  - 满意度
+  - 学习转化率
+  - 培训ROI
+  keyword_clusters:
+  - - 培训体系
+    - 课程开发
+    - 培训交付
+    - 效果评估
+  - - 学习平台
+    - TTT
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出培训体系和课程开发，用数据量化成果，强调对业务的理解。
+- template_code: TPL_047
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: hr_薪酬福利专员
+  industry_name: 人力资源
+  role_family: 薪酬福利专员
+  recommended_layouts:
+  - single_column_ats
+  - tech_stack_first
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 薪酬竞争力
+  - 福利满意度
+  - 成本控制
+  - 合规达标
+  keyword_clusters:
+  - - 薪酬设计
+    - 福利管理
+    - 薪酬调研
+    - 绩效挂钩
+  - - 社保公积金
+    - 个税筹划
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出薪酬设计和福利管理，用数据量化成果，强调对业务的理解。
+- template_code: TPL_048
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: education_课程顾问
+  industry_name: 教育培训
+  role_family: 课程顾问
+  recommended_layouts:
+  - modern_two_column
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 销售额
+  - 转化率
+  - 客户满意度
+  - 续费率
+  keyword_clusters:
+  - - 销售
+    - 客户服务
+    - 课程规划
+    - 业绩达成
+  - - 沟通技巧
+    - 需求分析
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出销售转化和客户服务，用数据量化成果，强调对业务的理解。
+- template_code: TPL_049
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: education_教务管理
+  industry_name: 教育培训
+  role_family: 教务管理
+  recommended_layouts:
+  - single_column_ats
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 排课准确率
+  - 学员满意度
+  - 教师利用率
+  - 数据准确率
+  keyword_clusters:
+  - - 教务管理
+    - 排课
+    - 学员管理
+    - 教师协调
+  - - 数据统计
+    - CRM
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出排课管理和学员服务，用数据量化成果，强调对业务的理解。
+- template_code: TPL_050
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: education_学科教师
+  industry_name: 教育培训
+  role_family: 学科教师
+  recommended_layouts:
+  - single_column_ats
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 学生成绩提升
+  - 班级平均分
+  - 家长满意度
+  - 课程完成率
+  keyword_clusters:
+  - - 教学
+    - 课程设计
+    - 学生管理
+    - 成绩提升
+  - - 家校沟通
+    - 教研
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出教学能力和学生成绩，用数据量化成果，强调对业务的理解。
+- template_code: TPL_051
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: education_教育产品经理
+  industry_name: 教育培训
+  role_family: 教育产品经理
+  recommended_layouts:
+  - modern_two_column
+  - creative_portfolio
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 用户增长
+  - 完课率
+  - 学习效果
+  - 产品评分
+  keyword_clusters:
+  - - 产品设计
+    - 用户需求
+    - 课程产品
+    - 数据分析
+  - - 在线教育
+    - 学习效果
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出产品设计和用户需求，用数据量化成果，强调对业务的理解。
+- template_code: TPL_052
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: healthcare_医药代表
+  industry_name: 医疗健康
+  role_family: 医药代表
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 销售额
+  - 客户数量
+  - 市场份额
+  - 学术活动数
+  keyword_clusters:
+  - - 医药销售
+    - 客户开发
+    - 产品知识
+    - 医学背景
+  - - 学术推广
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出客户开发和产品推广，用数据量化成果，强调对业务的理解。
+- template_code: TPL_053
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: healthcare_临床研究员
+  industry_name: 医疗健康
+  role_family: 临床研究员
+  recommended_layouts:
+  - single_column_ats
+  - tech_stack_first
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 入组人数
+  - 试验进度
+  - 数据质量
+  - 合规达标
+  keyword_clusters:
+  - - 临床试验
+    - GCP
+    - 数据管理
+    - 统计分析
+  - - 药物研发
+    - 医学写作
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出临床试验和数据管理，用数据量化成果，强调对业务的理解。
+- template_code: TPL_054
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: healthcare_医疗器械销售
+  industry_name: 医疗健康
+  role_family: 医疗器械销售
+  recommended_layouts:
+  - single_column_ats
+  - tech_stack_first
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 销售额
+  - 客户数量
+  - 产品培训
+  - 售后支持
+  keyword_clusters:
+  - - 医疗器械
+    - 产品知识
+    - 客户开发
+    - 技术支持
+  - - 销售技巧
+    - 医学背景
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出产品知识和客户开发，用数据量化成果，强调对业务的理解。
+- template_code: TPL_055
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: healthcare_健康管理师
+  industry_name: 医疗健康
+  role_family: 健康管理师
+  recommended_layouts:
+  - modern_two_column
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 客户管理数
+  - 健康改善率
+  - 满意度
+  - 复购率
+  keyword_clusters:
+  - - 健康管理
+    - 健康评估
+    - 营养指导
+    - 健康档案
+  - - 慢病管理
+    - 健康宣教
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出健康评估和方案制定，用数据量化成果，强调对业务的理解。
+- template_code: TPL_056
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: admin_行政专员
+  industry_name: 行政文职
+  role_family: 行政专员
+  recommended_layouts:
+  - single_column_ats
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 事务处理效率
+  - 文档准确率
+  - 会议组织数
+  - 成本控制
+  keyword_clusters:
+  - - 行政管理
+    - 文档管理
+    - 会议组织
+    - 费用报销
+  - - 办公用品
+    - 档案管理
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出行政事务和文档管理，用数据量化成果，强调对业务的理解。
+- template_code: TPL_057
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: admin_前台接待
+  industry_name: 行政文职
+  role_family: 前台接待
+  recommended_layouts:
+  - modern_two_column
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 访客满意度
+  - 电话转接准确率
+  - 投诉处理
+  - 服务响应时间
+  keyword_clusters:
+  - - 前台接待
+    - 访客管理
+    - 电话礼仪
+    - 行政支持
+  - - 服务意识
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出接待服务和电话转接，用数据量化成果，强调对业务的理解。
+- template_code: TPL_058
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: admin_文秘_助理
+  industry_name: 行政文职
+  role_family: 文秘/助理
+  recommended_layouts:
+  - single_column_ats
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 日程准确率
+  - 文档处理数
+  - 会议支持
+  - 领导满意度
+  keyword_clusters:
+  - - 日程管理
+    - 文档撰写
+    - 会议安排
+    - 商务接待
+  - - 办公软件
+    - 沟通协调
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出日程管理和文档撰写，用数据量化成果，强调对业务的理解。
+- template_code: TPL_059
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: admin_档案管理员
+  industry_name: 行政文职
+  role_family: 档案管理员
+  recommended_layouts:
+  - single_column_ats
+  - tech_stack_first
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 档案准确率
+  - 检索效率
+  - 数字化进度
+  - 保密合规
+  keyword_clusters:
+  - - 档案管理
+    - 文件整理
+    - 信息检索
+    - 数字化
+  - - 保密制度
+    - 档案系统
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出档案整理和信息检索，用数据量化成果，强调对业务的理解。
+- template_code: TPL_060
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: emerging_数据科学家
+  industry_name: 新兴
+  role_family: 数据科学家
+  recommended_layouts:
+  - tech_stack_first
+  - single_column_ats
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 模型准确率
+  - 业务提升
+  - 实验数量
+  - 数据规模
+  keyword_clusters:
+  - - 机器学习
+    - 深度学习
+    - Python
+    - SQL
+  - - 统计建模
+    - 特征工程
+    - A/B测试
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出数据建模和算法开发，用数据量化成果，强调对业务的理解。
+- template_code: TPL_061
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: emerging_区块链开发
+  industry_name: 新兴
+  role_family: 区块链开发
+  recommended_layouts:
+  - tech_stack_first
+  - creative_portfolio
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 合约部署数
+  - 交易量
+  - 安全漏洞修复
+  - 项目上线
+  keyword_clusters:
+  - - 区块链
+    - 智能合约
+    - Solidity
+    - 以太坊
+  - - 共识算法
+    - 加密技术
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出区块链技术和智能合约，用数据量化成果，强调对业务的理解。
+- template_code: TPL_062
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: emerging_ai产品经理
+  industry_name: 新兴
+  role_family: AI产品经理
+  recommended_layouts:
+  - modern_two_column
+  - tech_stack_first
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - 产品上线数
+  - 用户增长
+  - 模型效果
+  - 业务价值
+  keyword_clusters:
+  - - AI产品
+    - 机器学习
+    - NLP
+    - CV
+  - - 产品规划
+    - 用户研究
+    - 数据驱动
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出AI产品规划和技术理解，用数据量化成果，强调对业务的理解。
+- template_code: TPL_063
+  depth: skeleton
+  confidence: medium
+  last_reviewed: '2026-06-17'
+  playbook_id: emerging_esg分析师
+  industry_name: 新兴
+  role_family: ESG分析师
+  recommended_layouts:
+  - single_column_ats
+  - modern_two_column
+  section_order:
+  - 个人信息
+  - 个人优势
+  - 专业技能
+  - 工作经历
+  - 项目经历
+  - 教育经历
+  must_have_metrics:
+  - ESG评级
+  - 报告数量
+  - 减碳目标
+  - 利益相关方满意度
+  keyword_clusters:
+  - - ESG
+    - 可持续发展
+    - 碳中和
+    - 社会责任
+  - - 数据分析
+    - 报告撰写
+  anti_patterns:
+  - 仅罗列技能无应用场景
+  - 缺乏量化数据支撑
+  - 忽视业务价值描述
+  - 简历内容与岗位不匹配
+  - 过度使用非标准格式
+  - 缺乏关键词优化
+  rewrite_tone: 突出ESG评估和可持续金融，用数据量化成果，强调对业务的理解。

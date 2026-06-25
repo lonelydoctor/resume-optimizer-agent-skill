@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/lonelydoctor/resume-optimizer-agent-skill#readme
+    about: README, Quick Start, and local usage examples.
+  - name: Security report
+    url: https://github.com/lonelydoctor/resume-optimizer-agent-skill/security/advisories/new
+    about: Report a vulnerability privately. Do not open a public issue.

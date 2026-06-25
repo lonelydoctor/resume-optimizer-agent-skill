@@ -1,0 +1,217 @@
+{
+  "schema_version": "resume_skill_v1",
+  "resume_outputs": {
+    "resume_markdown": "# 张三\n\n## 个人信息\n- 电话：138-0000-0000\n- 邮箱：zhangsan@example.com\n\n## 工作经历\n### 某科技公司 | Java后端开发 | 2020.03-至今\n- 负责订单系统开发\n- 优化了查询性能\n",
+    "version_id": "v1",
+    "version_label": "初始版本"
+  },
+  "diagnosis": {
+    "overall_score": 78,
+    "score_level": "B",
+    "dimension_scores": [
+      {
+        "key": "job_fit",
+        "name": "专业吻合度",
+        "score": 80,
+        "desc": "技能与岗位匹配度较高",
+        "fix_tips": ["补充更多技术关键词"]
+      },
+      {
+        "key": "completeness",
+        "name": "内容完整度",
+        "score": 75,
+        "desc": "主要模块齐全，但缺少项目细节",
+        "fix_tips": ["补充项目背景和目标", "增加更多工作成果"]
+      },
+      {
+        "key": "readability",
+        "name": "阅读效率",
+        "score": 82,
+        "desc": "结构清晰，易于阅读",
+        "fix_tips": ["使用更简洁的表达"]
+      },
+      {
+        "key": "achievement",
+        "name": "业绩证明度",
+        "score": 65,
+        "desc": "缺少量化数据和成果展示",
+        "fix_tips": ["补充具体数据指标", "使用STAR法则"]
+      },
+      {
+        "key": "stability",
+        "name": "稳定性",
+        "score": 88,
+        "desc": "工作经历稳定",
+        "fix_tips": []
+      },
+      {
+        "key": "endorsement",
+        "name": "背书与潜力",
+        "score": 78,
+        "desc": "有一定技术深度",
+        "fix_tips": ["增加技术亮点"]
+      }
+    ],
+    "ats_and_keywords": {
+      "ats_risk_level": "medium",
+      "keyword_coverage_pct": 65,
+      "covered_keywords": ["Java", "Spring", "MySQL"],
+      "missing_keywords": ["Redis", "微服务", "高并发"],
+      "keyword_density_notes": ["技术关键词密度适中"]
+    },
+    "issues": [
+      {
+        "severity": "P0",
+        "category": "量化",
+        "gate": "技术可信度 / Hiring Manager 深挖",
+        "title": "工作成果缺少数据支撑",
+        "why_it_matters": "数据是证明能力的直接证据，缺少数据导致说服力不足",
+        "how_to_fix": "为每项工作补充具体数据指标",
+        "example_before": "负责订单系统开发，优化了查询性能",
+        "example_after": "负责订单系统开发，通过引入Redis缓存将查询性能提升60%，QPS从500提升至1200"
+      },
+      {
+        "severity": "P0",
+        "category": "结构",
+        "gate": "技术面 / 项目深挖",
+        "title": "项目经历描述过于简单",
+        "why_it_matters": "无法体现项目复杂度和个人贡献",
+        "how_to_fix": "使用STAR法则重新组织项目描述",
+        "example_before": "优化了查询性能",
+        "example_after": "【背景】订单查询接口响应慢影响用户体验；【任务】负责性能优化；【行动】引入Redis缓存+SQL优化；【结果】响应时间从500ms降至150ms"
+      },
+      {
+        "severity": "P0",
+        "category": "关键词",
+        "gate": "ATS/JD 匹配",
+        "title": "缺少目标岗位关键词",
+        "why_it_matters": "ATS系统通过关键词筛选简历",
+        "how_to_fix": "在技能和项目中自然融入JD关键词",
+        "example_before": "",
+        "example_after": ""
+      },
+      {
+        "severity": "P1",
+        "category": "表述",
+        "gate": "HR 首筛",
+        "title": "使用被动语态过多",
+        "why_it_matters": "主动语态更有冲击力",
+        "how_to_fix": "将'负责'改为'主导''完成''实现'",
+        "example_before": "负责接口开发",
+        "example_after": "主导订单接口开发，支撑日均100万单业务"
+      },
+      {
+        "severity": "P1",
+        "category": "格式",
+        "gate": "HR 首筛 / ATS 解析",
+        "title": "时间格式不统一",
+        "why_it_matters": "影响专业度",
+        "how_to_fix": "统一使用'2020.03-2022.05'格式",
+        "example_before": "2020年3月-至今",
+        "example_after": "2020.03-至今"
+      },
+      {
+        "severity": "P2",
+        "category": "亮点",
+        "gate": "HR 首筛",
+        "title": "个人优势不够突出",
+        "why_it_matters": "HR在前10秒决定是否继续阅读",
+        "how_to_fix": "提炼3个核心亮点前置展示",
+        "example_before": "",
+        "example_after": ""
+      }
+    ],
+    "strengths": [
+      {
+        "title": "技术栈匹配度高",
+        "evidence": "Java、Spring、MySQL等核心技能与目标岗位要求完全匹配"
+      },
+      {
+        "title": "工作经历稳定",
+        "evidence": "在同一家公司工作4年，体现职业稳定性"
+      },
+      {
+        "title": "有系统优化经验",
+        "evidence": "有性能优化相关经历，说明具备技术深度"
+      }
+    ],
+    "quick_wins": [
+      {
+        "title": "补充量化数据",
+        "steps": [
+          "统计你负责系统的日均PV/UV",
+          "记录接口响应时间优化前后的对比",
+          "补充团队规模、项目周期等信息"
+        ]
+      },
+      {
+        "title": "增加关键词覆盖",
+        "steps": [
+          "在技能清单中添加Redis、微服务",
+          "在项目描述中自然融入分布式、高并发等词",
+          "使用#技术栈#标签标注关键词"
+        ]
+      },
+      {
+        "title": "重写项目描述",
+        "steps": [
+          "使用STAR法则重新组织",
+          "突出技术难点和解决方案",
+          "补充项目成果数据"
+        ]
+      }
+    ],
+    "hiring_gate_assessment": [
+      {
+        "gate": "HR 首筛",
+        "evaluator": "招聘专员 / HRBP",
+        "risk_level": "中风险",
+        "evidence": "Java后端开发标题、4年稳定经历、联系方式齐全",
+        "gaps": ["个人优势不够前置", "时间格式不统一"],
+        "next_action": "把目标岗位和3个可验证亮点放在首屏，统一日期格式"
+      },
+      {
+        "gate": "ATS/JD 匹配",
+        "evaluator": "招聘系统 + 招聘专员关键词复核",
+        "risk_level": "中风险",
+        "evidence": "已覆盖 Java、Spring、MySQL",
+        "gaps": ["Redis", "微服务", "高并发"],
+        "next_action": "只把真实做过的关键词放入技能和项目动作，无法证明的保留为补充问题"
+      },
+      {
+        "gate": "技术面 / 项目深挖",
+        "evaluator": "技术面试官 / Hiring Manager",
+        "risk_level": "高风险",
+        "evidence": "有订单系统和性能优化经历",
+        "gaps": ["缺少系统规模", "缺少优化前后指标", "个人贡献边界不清"],
+        "next_action": "补齐 QPS、响应时间、瓶颈定位方法和你负责的模块"
+      }
+    ],
+    "evidence_matrix": [
+      {
+        "requirement": "Java 后端开发",
+        "gate": "HR 首筛 / 技术面",
+        "status": "strong",
+        "resume_evidence": "某科技公司 | Java后端开发 | 2020.03-至今",
+        "interview_story": "订单系统开发项目",
+        "next_question": "这个订单系统的核心业务量和你负责的模块分别是什么？"
+      },
+      {
+        "requirement": "Redis / 高并发",
+        "gate": "ATS/JD 匹配 / 技术面",
+        "status": "weak",
+        "resume_evidence": "优化了查询性能",
+        "interview_story": "性能优化深挖",
+        "next_question": "是否真实使用 Redis？优化前后 QPS、p95/p99 或响应时间是多少？"
+      },
+      {
+        "requirement": "微服务经验",
+        "gate": "技术面",
+        "status": "missing",
+        "resume_evidence": "",
+        "interview_story": "",
+        "next_question": "你是否参与过服务拆分、服务治理、链路追踪或灰度发布？"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+# US-Tech resume style configuration (English) — non-destructive companion to
+# the Chinese template-styles.yaml. Same structure; US-appropriate fonts,
+# leveling, and market conventions. Defines 4 standard resume styles, plus
+# experience-level weighting and US tech market standards.
+
+template_styles:
+  ats_clean:
+    display_name: "ATS Clean"
+    description: "Single-column, parser-safe, keyword-dense. The default and safest choice for US tech applications submitted through Workday, Greenhouse, Lever, or Ashby."
+    target_audience: "Any US tech applicant (SWE / Data / PM); required when the application runs through an ATS."
+    color_scheme:
+      primary: "#1a1a1a"      # near-black body text
+      secondary: "#333333"    # section headings
+      accent: "#000000"       # rules and emphasis
+      background: "#ffffff"   # white
+    font_family: "Calibri, Arial, Helvetica, sans-serif"
+    layout: "single column"
+    section_order:
+      - Contact
+      - Summary
+      - Skills
+      - Experience
+      - Projects
+      - Education
+    features:
+      - single-column flow that parses cleanly
+      - standard system fonts
+      - keyword-dense, categorized Skills block
+      - black text on white background
+      - real, selectable text (no text-as-image)
+    anti_features:
+      - multi-column or table layouts
+      - photo / headshot
+      - icons or graphical skill bars
+      - text embedded in images
+      - headers/footers holding key content (often dropped by parsers)
+
+  modern_minimal:
+    display_name: "Modern Minimal"
+    description: "Clean, generous whitespace, restrained accent color. Reads well for humans while staying ATS-friendly; common at startups and consumer tech."
+    target_audience: "SWE, PM, and Data candidates at startups and product-led companies where a recruiter reads the PDF directly."
+    color_scheme:
+      primary: "#1f2933"      # slate
+      secondary: "#3e4c59"    # muted slate
+      accent: "#2563eb"       # restrained blue
+      background: "#ffffff"
+    font_family: "Helvetica, Arial, Calibri, sans-serif"
+    layout: "single column (optional skills sidebar)"
+    section_order:
+      - Contact
+      - Summary
+      - Skills
+      - Experience
+      - Projects
+      - Education
+    features:
+      - generous whitespace
+      - one restrained accent color for headings
+      - clear visual hierarchy
+      - modern sans-serif type
+    anti_features:
+      - heavy color or gradients
+      - dense, cramped spacing
+      - decorative backgrounds
+      - anything that reduces ATS readability
+
+  technical_professional:
+    display_name: "Technical Professional"
+    description: "Skills-forward and project-driven with quantified impact. Surfaces stack and metrics early for engineering, infra, ML, and data roles."
+    target_audience: "Backend, Infra/Platform, ML, DevOps/SRE, and Data Engineering candidates whose stack and scale are the headline."
+    color_scheme:
+      primary: "#0f2942"      # deep navy
+      secondary: "#1d3f5e"    # navy
+      accent: "#2b6cb0"       # technical blue
+      background: "#ffffff"
+    font_family: "Calibri, Arial, Georgia, sans-serif"
+    layout: "skills matrix first"
+    section_order:
+      - Contact
+      - Summary
+      - Skills
+      - Experience
+      - Projects
+      - Education
+    features:
+      - categorized skills block up top
+      - metrics and scale emphasized (p99, QPS, uptime, cost)
+      - technology keywords matched to the JD
+      - project and impact driven
+    anti_features:
+      - skill lists with no application or scope
+      - missing quantified impact
+      - buzzword soup without system context
+
+  executive_serif:
+    display_name: "Executive Serif"
+    description: "A polished serif look for senior leadership resumes. Conveys gravitas while remaining single-column and ATS-safe; suited to EM, senior TPM, and staff+ candidates."
+    target_audience: "Engineering Managers, senior TPMs, and Staff/Principal candidates where leadership and scope are the story."
+    color_scheme:
+      primary: "#1a1a1a"
+      secondary: "#2d2d2d"
+      accent: "#5b4636"       # muted brown
+      background: "#ffffff"
+    font_family: "Georgia, Calibri, Arial, serif"
+    layout: "single column"
+    section_order:
+      - Contact
+      - Summary
+      - Experience
+      - Skills
+      - Projects
+      - Education
+    features:
+      - serif headings for a senior tone
+      - Experience placed above Skills
+      - scope, leadership, and outcomes emphasized
+      - still single-column and parser-safe
+    anti_features:
+      - IC-level detail with no leadership signal
+      - decorative elements that hurt ATS parsing
+      - multi-column or table layouts
+
+# Experience-level configuration (US tech leveling). Section weights are a
+# rough guide to where attention and page space should go at each level.
+experience_levels:
+  new_grad:
+    display_name: "New Grad / L3 [0-1 yr]"
+    years: "0-1 years (internships count)"
+    page_count: "1 page"
+    section_weights:
+      Education: "25%"
+      Projects: "25%"
+      Experience: "25%"   # internships
+      Skills: "15%"
+      Other: "10%"
+    focus_areas:
+      - internships
+      - substantial projects (with links)
+      - core CS fundamentals
+      - relevant coursework
+      - hackathons / competitions
+    metric_types:
+      - users / requests served
+      - latency or efficiency improvement
+      - test coverage added
+      - project shipped / adoption
+
+  mid:
+    display_name: "Mid / L4 [3-5 yrs]"
+    years: "3-5 years full-time"
+    page_count: "1 page"
+    section_weights:
+      Experience: "45%"
+      Skills: "20%"
+      Projects: "15%"
+      Education: "10%"
+      Other: "10%"
+    focus_areas:
+      - end-to-end feature ownership
+      - technical depth in the stack
+      - measurable system/product impact
+      - cross-functional collaboration
+    metric_types:
+      - p99 latency / throughput
+      - A/B lift / conversion
+      - uptime / reliability
+      - cost saved
+
+  senior:
+    display_name: "Senior / L5 [5-8 yrs]"
+    years: "5-8 years full-time"
+    page_count: "1-2 pages"
+    section_weights:
+      Experience: "50%"
+      Skills: "15%"
+      Projects: "15%"
+      Education: "10%"
+      Other: "10%"
+    focus_areas:
+      - scope and ambiguity owned
+      - technical leadership / design
+      - cross-team impact
+      - mentorship
+    metric_types:
+      - org-wide adoption
+      - business impact ($, %)
+      - reliability at scale
+      - engineers mentored
+
+  staff_plus:
+    display_name: "Staff+ / L6+ [8+ yrs]"
+    years: "8+ years full-time"
+    page_count: "2 pages"
+    section_weights:
+      Experience: "55%"
+      Skills: "10%"
+      Projects: "15%"
+      Education: "10%"
+      Other: "10%"
+    focus_areas:
+      - org / company-level technical strategy
+      - influence beyond own team
+      - hard trade-offs and architecture
+      - driving alignment across orgs
+    metric_types:
+      - business growth
+      - platform / system adoption
+      - cost and reliability at scale
+      - technical influence
+
+  manager:
+    display_name: "Engineering Manager / M1-M2 [7-12 yrs]"
+    years: "7-12 years (incl. management)"
+    page_count: "2 pages"
+    section_weights:
+      Experience: "55%"
+      Skills: "10%"
+      Leadership: "15%"
+      Education: "10%"
+      Other: "10%"
+    focus_areas:
+      - team growth and retention
+      - delivery and execution
+      - technical direction
+      - hiring and performance management
+    metric_types:
+      - team size grown
+      - delivery throughput
+      - retention / promotions
+      - reliability of owned systems
+
+# US tech hiring conventions.
+market_standards:
+  file_format:
+    preferred: "PDF"
+    acceptable: ["DOCX"]
+    not_recommended: ["image formats", "PAGES"]
+    max_size: "Under 2MB; keep to 1-2 pages"
+
+  font_recommendations:
+    - Calibri
+    - Arial
+    - Helvetica
+    - Georgia
+
+  font_sizes:
+    name: "16-22pt"
+    heading: "12-14pt"
+    body: "10-11pt"
+
+  contact_line:
+    format: "Name · City, ST · email · phone · LinkedIn · GitHub"
+    notes:
+      - "Use a US city and two-letter state code (e.g. Seattle, WA)."
+      - "Add a portfolio URL for design roles; GitHub for engineering roles."
+      - "Hyperlink LinkedIn/GitHub/portfolio rather than printing long URLs."
+
+  content_guidelines:
+    avoid:
+      - photo / headshot
+      - date of birth, age, gender, marital status, nationality
+      - multi-column or table layouts
+      - graphical skill bars or rating dials
+      - text embedded in images
+      - objective statements ("seeking a challenging role...")
+    recommend:
+      - reverse-chronological experience
+      - quantified impact on every bullet
+      - categorized, keyword-dense Skills block
+      - strong past-tense action verbs
+      - one page for early-to-mid career, two for senior+

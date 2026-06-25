@@ -1,0 +1,261 @@
+# 模板风格配置
+# 定义4种标准简历模板风格及其特征
+
+template_styles:
+  business_classic:
+    display_name: "商务经典型"
+    description: "保守稳重、信息密集、ATS友好、标准排版"
+    target_audience: "传统行业、国企央企、金融机构求职者"
+    color_scheme:
+      primary: "#1a1a1a"      # 主色：深黑
+      secondary: "#333333"   # 次要色：深灰
+      accent: "#000000"      # 强调色：纯黑
+      background: "#ffffff"  # 背景色：白色
+    font_family: "微软雅黑, 宋体, 思源黑体"
+    layout: "单栏布局"
+    section_order:
+      - 个人信息
+      - 教育背景
+      - 工作经历
+      - 专业技能
+      - 证书荣誉
+    features:
+      - 避免装饰元素
+      - 纯文字为主
+      - 标准字体
+      - 关键词密集
+      - 黑色字体白色背景
+    anti_features:
+      - 图片头像
+      - 复杂表格
+      - 特殊字体
+      - 图形化技能条
+
+  modern_minimal:
+    display_name: "简约现代型"
+    description: "简洁清晰、留白合理、现代字体、轻度装饰"
+    target_audience: "互联网、科技公司、外企求职者"
+    color_scheme:
+      primary: "#2c3e50"      # 主色：深蓝灰
+      secondary: "#34495e"   # 次要色：灰蓝
+      accent: "#3498db"      # 强调色：现代蓝
+      background: "#ffffff"  # 背景色：白色
+    font_family: "微软雅黑, 苹方, 思源黑体"
+    layout: "单栏或双栏"
+    section_order:
+      - 个人优势
+      - 工作经历
+      - 项目经验
+      - 教育背景
+      - 技能证书
+    features:
+      - 合理留白
+      - 现代字体
+      - 轻度装饰元素
+      - 清晰的视觉层次
+      - 使用灰色/蓝色作为强调色
+    anti_features:
+      - 过度装饰
+      - 色彩过于鲜艳
+      - 复杂背景图案
+
+  creative_dynamic:
+    display_name: "创意活力型"
+    description: "个性突出、视觉冲击力、非传统布局、图标化表达"
+    target_audience: "设计、广告、传媒、创意产业求职者"
+    color_scheme:
+      primary: "#e74c3c"      # 主色：活力红
+      secondary: "#9b59b6"   # 次要色：创意紫
+      accent: "#f39c12"      # 强调色：活力橙
+      background: "#ffffff"  # 背景色：白色
+    font_family: "思源黑体, 苹方, 微软雅黑"
+    layout: "不对称布局"
+    section_order:
+      - 个人作品
+      - 项目经验
+      - 工作经历
+      - 技能工具
+      - 教育背景
+    features:
+      - 不对称布局
+      - 使用渐变色
+      - 可包含头像或图标
+      - 视觉冲击力
+      - 图标化表达
+    anti_features:
+      - 信息密度过低
+      - 过度装饰影响可读性
+      - ATS不友好元素过多
+
+  tech_professional:
+    display_name: "技术专业型"
+    description: "技能优先、项目驱动、关键词密集、指标量化"
+    target_audience: "IT、互联网、科研机构技术岗位求职者"
+    color_scheme:
+      primary: "#1e3a5f"      # 主色：科技蓝
+      secondary: "#2c5282"   # 次要色：深科技蓝
+      accent: "#4299e1"      # 强调色：亮蓝
+      background: "#ffffff"  # 背景色：白色
+    font_family: "Consolas, Monaco, 微软雅黑"
+    layout: "技能矩阵优先"
+    section_order:
+      - 技术技能
+      - 项目经历
+      - 工作经历
+      - 开源贡献
+      - 教育背景
+    features:
+      - 突出技能矩阵
+      - 项目经验前置
+      - 使用技术标签
+      - 量化指标突出
+      - 关键词密集
+    anti_features:
+      - 技能罗列无场景
+      - 缺乏技术深度说明
+      - 忽视业务价值
+
+# 经验级别配置
+experience_levels:
+  entry:
+    display_name: "应届生/实习生"
+    years: "0年经验或实习经验"
+    page_count: "1页"
+    section_weights:
+      教育背景: "20%"
+      实习经历: "25%"
+      项目经验: "20%"
+      校园活动: "15%"
+      技能证书: "10%"
+      其他: "10%"
+    focus_areas:
+      - 教育背景
+      - 实习经历
+      - 校园活动
+      - 技能证书
+      - 项目经验
+    metric_types:
+      - 项目成果
+      - 学业成绩
+      - 获奖情况
+      - 参与度
+
+  junior:
+    display_name: "初级[1-3年]"
+    years: "1-3年全职工作经验"
+    page_count: "1-2页"
+    section_weights:
+      工作经历: "30%"
+      项目经验: "25%"
+      专业技能: "20%"
+      教育背景: "15%"
+      其他: "10%"
+    focus_areas:
+      - 专业技能
+      - 工作经历
+      - 项目成果
+      - 学习能力
+      - 团队协作
+    metric_types:
+      - 性能提升
+      - 效率改进
+      - 功能实现
+      - 团队协作成果
+
+  mid:
+    display_name: "中级[3-5年]"
+    years: "3-5年全职工作经验"
+    page_count: "2页"
+    section_weights:
+      工作经历: "35%"
+      项目经验: "30%"
+      专业技能: "15%"
+      团队贡献: "10%"
+      教育背景: "10%"
+    focus_areas:
+      - 项目领导
+      - 技术深度
+      - 业务理解
+      - 独立负责模块
+      - mentoring
+    metric_types:
+      - 项目收益
+      - 技术突破
+      - 团队成长
+      - 业务影响
+
+  senior:
+    display_name: "高级[5-10年]"
+    years: "5-10年全职工作经验"
+    page_count: "2-3页"
+    section_weights:
+      工作经历: "40%"
+      项目经验: "25%"
+      管理经验: "15%"
+      专业技能: "10%"
+      其他: "10%"
+    focus_areas:
+      - 架构设计
+      - 技术规划
+      - 团队管理
+      - 业务决策
+      - 战略贡献
+    metric_types:
+      - 团队规模
+      - 业务增长
+      - 技术影响力
+      - 成本节约
+
+  expert:
+    display_name: "资深[10年以上]"
+    years: "10年以上全职工作经验"
+    page_count: "2-3页"
+    section_weights:
+      工作经历: "35%"
+      管理经验: "25%"
+      战略项目: "20%"
+      行业影响: "15%"
+      其他: "5%"
+    focus_areas:
+      - 战略规划
+      - 行业影响力
+      - 高管决策
+      - 跨部门协调
+      - 创新推动
+    metric_types:
+      - 业务增长
+      - 市场份额
+      - 团队规模
+      - ROI
+      - 创新成果
+
+# 中国招聘市场通用规范
+market_standards:
+  file_format:
+    preferred: "PDF"
+    acceptable: ["DOCX"]
+    not_recommended: ["图片格式", "PAGES"]
+    max_size: "2MB"
+  
+  font_recommendations:
+    - 微软雅黑
+    - 思源黑体
+    - 宋体
+    - 苹方
+  
+  font_sizes:
+    name: "16-18pt"
+    heading: "12-14pt"
+    body: "10-11pt"
+  
+  content_guidelines:
+    avoid:
+      - 图片头像
+      - 复杂表格
+      - 特殊字体
+      - 图形化技能条
+    recommend:
+      - 纯文字
+      - 标准字体
+      - 清晰标题
+      - 关键词密集

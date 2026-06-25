@@ -1,0 +1,131 @@
+{
+  "schema_version": "resume_skill_v1",
+  "language": "en",
+  "resume_outputs": {
+    "resume_markdown": "# Alex Carter\n\n## Experience\n### Stripe | Senior Software Engineer | Apr 2021 - Present\n- Worked on the payments ledger service\n- Improved query performance\n",
+    "version_id": "v1",
+    "version_label": "Initial draft"
+  },
+  "diagnosis": {
+    "overall_score": 76,
+    "score_level": "B",
+    "dimension_scores": [
+      { "key": "job_fit", "name": "Job Fit", "score": 82, "desc": "Skills align well with senior backend roles", "fix_tips": ["Mirror more JD keywords (gRPC, observability)"] },
+      { "key": "completeness", "name": "Completeness", "score": 74, "desc": "Core sections present but project impact is thin", "fix_tips": ["Add project context and outcomes"] },
+      { "key": "readability", "name": "Readability", "score": 80, "desc": "Clean, single-column, scannable", "fix_tips": ["Tighten a few long bullets"] },
+      { "key": "achievement", "name": "Impact & Achievements", "score": 63, "desc": "Several bullets lack quantified results", "fix_tips": ["Add metrics: latency, QPS, cost, SLA"] },
+      { "key": "stability", "name": "Stability", "score": 85, "desc": "Reasonable tenure per role", "fix_tips": [] },
+      { "key": "endorsement", "name": "Endorsement & Potential", "score": 78, "desc": "OSS project and scale signals present", "fix_tips": ["Surface GitHub stars and adoption"] }
+    ],
+    "ats_and_keywords": {
+      "ats_risk_level": "medium",
+      "keyword_coverage_pct": 71,
+      "covered_keywords": ["Go", "Java", "Kubernetes", "AWS", "PostgreSQL"],
+      "missing_keywords": ["gRPC", "Terraform", "GraphQL", "Observability", "Kafka", "Redis", "CI/CD", "Microservices", "System Design", "Distributed Systems", "Datadog"]
+    },
+    "issues": [
+      {
+        "severity": "P0",
+        "category": "quantification",
+        "gate": "Technical credibility / Hiring manager deep dive",
+        "title": "Work bullets lack quantified impact",
+        "why_it_matters": "Numbers are the fastest proof of seniority; recruiters skim for them",
+        "how_to_fix": "Add a metric to every bullet (latency, QPS, cost, SLA, revenue)",
+        "example_before": "Worked on the payments ledger service and improved query performance",
+        "example_after": "Led the payments ledger redesign in Go, cutting p99 latency 42% (180ms to 105ms) under 50k+ QPS"
+      },
+      {
+        "severity": "P0",
+        "category": "keywords",
+        "gate": "ATS/JD match",
+        "title": "Missing target-role keywords for ATS",
+        "why_it_matters": "Workday/Greenhouse/Lever rank on keyword match before a human reads it",
+        "how_to_fix": "Weave gRPC, observability, and Terraform into Skills and Experience naturally",
+        "example_before": "",
+        "example_after": ""
+      },
+      {
+        "severity": "P1",
+        "category": "phrasing",
+        "gate": "Recruiter screen",
+        "title": "Weak verb 'Worked on'",
+        "why_it_matters": "Strong action verbs read as ownership",
+        "how_to_fix": "Replace 'Worked on' with 'Led', 'Architected', 'Drove'",
+        "example_before": "Worked on the payments ledger service",
+        "example_after": "Architected the idempotent payments ledger handling 50k+ QPS"
+      },
+      {
+        "severity": "P2",
+        "category": "summary",
+        "gate": "Recruiter screen",
+        "title": "Summary could lead with a headline metric",
+        "why_it_matters": "The top 2 lines decide whether the rest gets read",
+        "how_to_fix": "Open with years + one signature quantified win",
+        "example_before": "",
+        "example_after": ""
+      }
+    ],
+    "strengths": [
+      { "title": "Strong systems depth", "evidence": "Go, Kubernetes, Kafka, and distributed-systems experience match senior backend JDs" },
+      { "title": "Credible scale signals", "evidence": "Owned services at 50k+ QPS for 30M+ users" },
+      { "title": "Open-source endorsement", "evidence": "Maintains a 2.1k-star rate limiter adopted in production" }
+    ],
+    "quick_wins": [
+      { "title": "Add quantified metrics", "steps": ["Pull p99/latency before-after numbers", "State QPS and user scale", "Add cost and SLA deltas"] },
+      { "title": "Close keyword gaps", "steps": ["Add gRPC, Terraform, observability to Skills", "Reference them in real bullets", "Avoid keyword stuffing"] },
+      { "title": "Rewrite the summary", "steps": ["Lead with years + one signature win", "Name the domain (payments/infra)", "Keep it to 2 lines"] }
+    ],
+    "hiring_gate_assessment": [
+      {
+        "gate": "Recruiter screen",
+        "evaluator": "Recruiter / sourcer",
+        "risk_level": "Medium",
+        "evidence": "Senior Software Engineer title, Stripe brand, backend systems domain",
+        "gaps": ["Summary does not lead with a signature quantified win"],
+        "next_action": "Move the strongest p99/QPS or cost outcome into the first two lines"
+      },
+      {
+        "gate": "ATS/JD match",
+        "evaluator": "ATS keyword pass + recruiter review",
+        "risk_level": "Medium",
+        "evidence": "Go, Java, Kubernetes, AWS, PostgreSQL are covered",
+        "gaps": ["gRPC", "Terraform", "Observability"],
+        "next_action": "Add only keywords backed by real work; unsupported keywords become follow-up questions"
+      },
+      {
+        "gate": "Technical screen / hiring manager",
+        "evaluator": "Senior engineer / hiring manager",
+        "risk_level": "High",
+        "evidence": "Payments ledger service and query-performance work",
+        "gaps": ["No before/after latency", "No ownership boundary", "No debugging method"],
+        "next_action": "Add p99/QPS/SLA details and prepare a 2-minute technical deep-dive story"
+      }
+    ],
+    "evidence_matrix": [
+      {
+        "requirement": "Senior backend ownership",
+        "gate": "Recruiter screen / HM screen",
+        "status": "strong",
+        "resume_evidence": "Stripe | Senior Software Engineer",
+        "interview_story": "Payments ledger ownership",
+        "next_question": "Which subsystem did you own end-to-end, and who depended on it?"
+      },
+      {
+        "requirement": "Performance and reliability",
+        "gate": "Technical screen",
+        "status": "weak",
+        "resume_evidence": "Improved query performance",
+        "interview_story": "p99 latency improvement",
+        "next_question": "What were the before/after p99, QPS, and SLA numbers?"
+      },
+      {
+        "requirement": "Observability / Terraform",
+        "gate": "ATS/JD match",
+        "status": "missing",
+        "resume_evidence": "",
+        "interview_story": "",
+        "next_question": "Have you used observability tooling or Terraform in production? In what scope?"
+      }
+    ]
+  }
+}

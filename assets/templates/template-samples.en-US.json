@@ -1,0 +1,376 @@
+[
+  {
+    "template_id": "TPL_US_001",
+    "source": "internal",
+    "job_family": "Software Engineering",
+    "role": "Backend Engineer",
+    "level_hint": "Mid / L4 [3-5 yrs]",
+    "layout_type": "single_column_ats",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Skills",
+      "Experience",
+      "Projects",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Single line, ATS-safe, no photo/age/gender: Name · City, ST · email · phone · LinkedIn · GitHub. Use a real city and two-letter state (e.g. Austin, TX). Hyperlink LinkedIn and GitHub.",
+      "Summary": "Two or three lines: years of backend experience, core stack (e.g. Go, Java), and one headline result at scale. Optional and best skipped for new grads; valuable for mid+ to frame the rest.",
+      "Skills": "Group by category: Languages (Go, Java, Python), Backend (microservices, gRPC, REST, Kafka), Data (PostgreSQL, Redis, DynamoDB), Infra (AWS, Kubernetes, Docker, CI/CD). List only what you can defend in an interview.",
+      "Experience": "Reverse-chronological. Company · Title · Location · dates. 3-5 bullets per role. Each bullet: strong past-tense verb + system built + how/stack + measured result (p99 latency, QPS, uptime, cost). Show ownership and scope.",
+      "Projects": "Only if they add signal beyond work (open source, side systems). Name the stack and a concrete outcome or link. Skip generic tutorial clones.",
+      "Education": "Degree, school, graduation year. New grads may add relevant coursework or a strong GPA; experienced engineers keep it to one line."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Mirror the JD's stack in Skills and Experience using exact tokens an ATS matches (Go, gRPC, Kubernetes, PostgreSQL, distributed systems). Weave keywords into accomplishment bullets rather than dumping an undifferentiated list.",
+    "anti_patterns": [
+      "responsibilities copied from the JD with no ownership",
+      "no quantified impact (latency, scale, cost left out)",
+      "buzzword soup without scope or system context",
+      "passive voice and weak verbs (\"responsible for\", \"helped with\")",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "US backend roles screen for systems thinking and measurable scale. This template front-loads a categorized Skills block for ATS keyword match and demands a quantified result on every Experience bullet."
+  },
+  {
+    "template_id": "TPL_US_002",
+    "source": "internal",
+    "job_family": "Software Engineering",
+    "role": "Backend Engineer (New Grad)",
+    "level_hint": "New Grad / L3 [0-1 yr]",
+    "layout_type": "single_column_ats",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Skills",
+      "Projects",
+      "Experience",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Name · City, ST · email · phone · LinkedIn · GitHub on one line. A GitHub link matters most at this level; make sure it has real, readable code.",
+      "Summary": "Optional. One line at most: degree, grad date, and the kind of backend role you want. Do not pad with adjectives.",
+      "Skills": "Languages and core CS first (Java, Python, Go, data structures, algorithms), then tools (REST, SQL, Git, Docker, unit testing). Honesty over breadth — recruiters probe these.",
+      "Projects": "Placed above Experience for new grads. Pick 2-3 substantial builds; for each: what it does, the stack, and a concrete number (users, latency, test coverage) plus a link.",
+      "Experience": "Internships, research, or part-time SWE work in reverse-chronological order. Quantify contribution even at internship scope; don't list coursework here.",
+      "Education": "Degree, school, graduation date, and relevant coursework or competition results. A strong GPA can stay; a weak one can go."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Match the JD's language and fundamentals (Java, algorithms, REST, SQL). Surface keywords in Projects since that is the strongest section. Keep the whole resume to one page.",
+    "anti_patterns": [
+      "coursework listed as if it were work experience",
+      "no quantified impact",
+      "projects with no link, stack, or outcome",
+      "passive voice and weak verbs",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "New-grad backend resumes lead with projects and internships because work history is thin. This template reorders Projects above Experience and keeps everything to one page."
+  },
+  {
+    "template_id": "TPL_US_004",
+    "source": "internal",
+    "job_family": "Software Engineering",
+    "role": "Frontend Engineer",
+    "level_hint": "Mid / L4 [3-5 yrs]",
+    "layout_type": "single_column_ats",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Skills",
+      "Experience",
+      "Projects",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Name · City, ST · email · phone · LinkedIn · GitHub (and portfolio URL if you have one). One line, ATS-safe.",
+      "Summary": "Two or three lines: years of frontend experience, primary framework (React/TypeScript), and a headline performance or product result.",
+      "Skills": "Categories: Languages (TypeScript, JavaScript, HTML, CSS), Frameworks (React, Next.js, Vue), Tooling (Webpack, Vite, Jest, Playwright), Concepts (performance, accessibility, design systems).",
+      "Experience": "Reverse-chronological. Each bullet ties a feature to a user-facing metric — Core Web Vitals, bundle size, conversion lift, accessibility — and names the framework/pattern used.",
+      "Projects": "Live demos with links earn attention here. Name the stack and the performance or UX outcome.",
+      "Education": "Degree, school, year on one line."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Use the JD's exact framework tokens (React, Next.js, TypeScript) and pair them with metric keywords (Core Web Vitals, LCP, accessibility). Avoid an ungrouped skill dump.",
+    "anti_patterns": [
+      "responsibilities copied from the JD with no ownership",
+      "no quantified impact (Web Vitals, conversion, bundle size missing)",
+      "\"pixel-pushing\" framing with no engineering depth",
+      "passive voice and weak verbs",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "Frontend roles want engineering depth tied to UX and performance outcomes. This template forces a user-facing metric onto each bullet and groups the modern JS stack for ATS match."
+  },
+  {
+    "template_id": "TPL_US_008",
+    "source": "internal",
+    "job_family": "Software Engineering",
+    "role": "Machine Learning Engineer",
+    "level_hint": "Senior / L5 [5-8 yrs]",
+    "layout_type": "skills_forward",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Skills",
+      "Experience",
+      "Projects",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Name · City, ST · email · phone · LinkedIn · GitHub. Link a Google Scholar or a strong GitHub if it shows real ML work.",
+      "Summary": "Two or three lines: years in ML, domains (ranking, NLP, recommendation), and a headline result tying a model to online business lift.",
+      "Skills": "Categories: ML (PyTorch, TensorFlow, scikit-learn), Data (Python, SQL, Spark, Airflow), Serving/MLOps (Kubernetes, model monitoring, A/B testing), Domains (recommendation, LLM, embeddings).",
+      "Experience": "Reverse-chronological. Each bullet pairs an offline metric (AUC, precision) with online lift from an A/B test, plus the production scale and latency. Show the model in production, not just a notebook.",
+      "Projects": "Research, Kaggle, or open-source ML with measurable results and links. Optional for senior candidates with strong work history.",
+      "Education": "Degree(s) and field. A relevant MS/PhD can include thesis topic in one line."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Match both modeling and infra tokens from the JD (PyTorch, feature engineering, model serving, A/B testing, Spark). Pair every model with a metric so keyword and impact land together.",
+    "anti_patterns": [
+      "lists model names without the problem, data, or impact",
+      "no quantified impact (offline metrics or online lift missing)",
+      "research framing with no production / serving story",
+      "passive voice and weak verbs",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "ML Engineer roles screen for models that shipped and moved a metric. This template requires both an offline metric and online A/B lift on each bullet, plus production scale and latency."
+  },
+  {
+    "template_id": "TPL_US_009",
+    "source": "internal",
+    "job_family": "Data",
+    "role": "Data Scientist",
+    "level_hint": "Mid / L4 [3-5 yrs]",
+    "layout_type": "single_column_ats",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Skills",
+      "Experience",
+      "Projects",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Name · City, ST · email · phone · LinkedIn · GitHub. One line, ATS-safe.",
+      "Summary": "Two or three lines: years in data science, methods (experimentation, causal inference, modeling), and a headline decision or metric you moved.",
+      "Skills": "Categories: Languages (Python, R, SQL), Stats (hypothesis testing, causal inference, regression), ML (scikit-learn, forecasting), Tools (Spark, dbt, Tableau, Airflow).",
+      "Experience": "Reverse-chronological. Each bullet connects an analysis or experiment to a decision and a moved business metric (A/B lift, retention, dollars). Name the method.",
+      "Projects": "Analyses or models with a clear question and result. Skip purely academic work unless it maps to the role.",
+      "Education": "Degree(s) and field. Quantitative MS/PhD can note focus area in one line."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Match the JD's method and tool tokens (A/B testing, experimentation, causal inference, SQL, Python). Tie each keyword to a decision so it reads as impact, not vocabulary.",
+    "anti_patterns": [
+      "analysis with no decision or business outcome attached",
+      "no quantified impact (lift, dollars, bps missing)",
+      "\"ran a model\" with no metric or validation",
+      "passive voice and weak verbs",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "Data Scientist roles reward analyses that changed a decision. This template forces a decision and a moved metric onto each bullet and names the statistical method used."
+  },
+  {
+    "template_id": "TPL_US_011",
+    "source": "internal",
+    "job_family": "Data",
+    "role": "Data Engineer",
+    "level_hint": "Mid / L4 [3-5 yrs]",
+    "layout_type": "single_column_ats",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Skills",
+      "Experience",
+      "Projects",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Name · City, ST · email · phone · LinkedIn · GitHub. One line, ATS-safe.",
+      "Summary": "Two or three lines: years building data platforms, core stack (Spark, Airflow, Snowflake), and a headline scale or reliability result.",
+      "Skills": "Categories: Languages (Python, SQL, Scala), Pipelines (Spark, Airflow, dbt, Kafka), Warehouses (Snowflake, BigQuery, Redshift), Infra (AWS, Docker, orchestration).",
+      "Experience": "Reverse-chronological. Each bullet quantifies data volume, pipeline freshness/SLA, or cost saved, and names the orchestration and warehouse stack.",
+      "Projects": "Pipeline or platform work with measurable scale or reliability. Include links where public.",
+      "Education": "Degree, school, year on one line."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Match the JD's pipeline and warehouse tokens (Spark, Airflow, dbt, Snowflake, Kafka). Anchor each to a volume, freshness, or cost number.",
+    "anti_patterns": [
+      "no quantified impact (volume, freshness, cost missing)",
+      "tool list with no pipeline or scale context",
+      "responsibilities copied from the JD with no ownership",
+      "passive voice and weak verbs",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "Data Engineer roles screen for reliable pipelines at scale. This template demands a volume, freshness, or cost number per bullet and groups the orchestration/warehouse stack for ATS match."
+  },
+  {
+    "template_id": "TPL_US_012",
+    "source": "internal",
+    "job_family": "Product",
+    "role": "Product Manager",
+    "level_hint": "Senior / L5 [5-8 yrs]",
+    "layout_type": "single_column_ats",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Skills",
+      "Experience",
+      "Projects",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Name · City, ST · email · phone · LinkedIn (· GitHub only if technical PM). One line, ATS-safe.",
+      "Summary": "Two or three lines: years in product, domain (growth, platform, 0-to-1), and a headline metric you owned and moved.",
+      "Skills": "Categories: Product (strategy, roadmap, discovery, prioritization), Analytics (A/B testing, SQL, experimentation, metrics), Collaboration (stakeholder management, cross-functional, user research).",
+      "Experience": "Reverse-chronological. Each bullet states the user problem, the decision you made (shipped or killed), and the metric outcome (DAU, retention, conversion, revenue). Own product decisions, not engineering tasks.",
+      "Projects": "Optional. Side products or 0-to-1 launches with a metric and your specific role.",
+      "Education": "Degree, school, year. MBA or technical degree on one line if relevant."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Match the JD's product and analytics tokens (roadmap, experimentation, A/B testing, stakeholder management, SQL). Lead bullets with outcomes so keywords read as results, not a glossary.",
+    "anti_patterns": [
+      "feature lists with no metric or outcome",
+      "takes credit for engineering work instead of product decisions",
+      "no quantified impact (DAU, retention, revenue missing)",
+      "vague \"drove alignment\" with no decision or result",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "PM roles screen for judgment and impact, not feature output. This template structures each bullet as problem → decision → moved metric and keeps credit on product decisions."
+  },
+  {
+    "template_id": "TPL_US_014",
+    "source": "internal",
+    "job_family": "Product",
+    "role": "Technical Program Manager (TPM)",
+    "level_hint": "Senior / L5 [5-9 yrs]",
+    "layout_type": "single_column_ats",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Skills",
+      "Experience",
+      "Projects",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Name · City, ST · email · phone · LinkedIn. One line, ATS-safe.",
+      "Summary": "Two or three lines: years in technical program management, the domains you've run (infra, data, platform migrations), and a headline delivery at scale.",
+      "Skills": "Categories: Program (dependency management, risk management, planning, OKRs), Technical (system design, distributed systems, the relevant stack), Process (Agile, Scrum, status reporting).",
+      "Experience": "Reverse-chronological. Each bullet quantifies the program (teams, engineers, dependencies, timeline) and the delivery outcome, and makes the technical complexity navigated explicit.",
+      "Projects": "Optional. Cross-team initiatives with measurable scope and outcome.",
+      "Education": "Degree, school, year. Technical degree or PMP on one line if relevant."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Match the JD's program and technical tokens (cross-functional, dependency management, migration, reliability, system design). Pair scope numbers with technical context so you read as a technical TPM.",
+    "anti_patterns": [
+      "status-update framing with no outcome or scope",
+      "no quantified impact (timeline, scope, efficiency missing)",
+      "reads as non-technical project coordination only",
+      "passive voice and weak verbs",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "TPM roles need scope plus technical credibility. This template quantifies program scale and delivery on every bullet and surfaces the technical complexity navigated."
+  },
+  {
+    "template_id": "TPL_US_015",
+    "source": "internal",
+    "job_family": "Engineering Management",
+    "role": "Engineering Manager",
+    "level_hint": "Senior / M1-M2 [7-12 yrs]",
+    "layout_type": "single_column_ats",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Experience",
+      "Skills",
+      "Projects",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Name · City, ST · email · phone · LinkedIn. One line, ATS-safe.",
+      "Summary": "Three lines: years managing, team size and domain, and a headline blend of people growth, delivery, and reliability.",
+      "Experience": "Placed above Skills for managers — it carries the story. Reverse-chronological. Bullets balance people (team grown, retention, promotions), delivery (what the team shipped, velocity), and technical direction (architecture, reliability). Quantify scope and outcomes.",
+      "Skills": "Categories: Leadership (people management, hiring, performance management, mentorship), Technical (architecture, distributed systems, the relevant stack), Execution (roadmap, OKRs, cross-functional).",
+      "Projects": "Usually omit for EMs; include only an exceptional initiative that shows direction.",
+      "Education": "Degree, school, year on one line."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Match the JD's leadership and technical tokens (people management, hiring, architecture, reliability, roadmap). Keep enough technical keywords to pass screens for hands-on EM roles.",
+    "anti_patterns": [
+      "IC accomplishments with no people-leadership signal",
+      "no quantified impact (team growth, delivery, retention missing)",
+      "\"managed a team\" with no scope or outcomes",
+      "vague leadership language with no result",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "EM roles screen for people leadership plus delivery and technical judgment. This template puts Experience above Skills and balances team growth, shipped work, and reliability on each bullet."
+  },
+  {
+    "template_id": "TPL_US_016",
+    "source": "internal",
+    "job_family": "Software Engineering",
+    "role": "DevOps / Site Reliability Engineer (SRE)",
+    "level_hint": "Mid / L4 [3-6 yrs]",
+    "layout_type": "skills_forward",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Skills",
+      "Experience",
+      "Projects",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Name · City, ST · email · phone · LinkedIn · GitHub. One line, ATS-safe.",
+      "Summary": "Two or three lines: years in reliability/infra, core stack (Kubernetes, Terraform, AWS), and a headline uptime or MTTR result.",
+      "Skills": "Categories: Orchestration (Kubernetes, Terraform, Helm, Docker), Cloud (AWS, GCP, CI/CD, GitOps), Observability (Prometheus, Grafana, SLO/SLI, PagerDuty), Languages (Python, Go, Bash).",
+      "Experience": "Reverse-chronological. Each bullet quantifies reliability (SLA/uptime, MTTR), deploy throughput, or toil removed, and ties incidents to concrete prevention.",
+      "Projects": "Automation or platform tooling with measurable reliability or toil reduction; links where public.",
+      "Education": "Degree, school, year on one line."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Match the JD's infra and reliability tokens (Kubernetes, Terraform, observability, SLO, incident response). Anchor each to an uptime, MTTR, or automation number.",
+    "anti_patterns": [
+      "no quantified impact (uptime, MTTR, cost missing)",
+      "tool list with no reliability or scale context",
+      "responsibilities copied from the JD with no ownership",
+      "passive voice and weak verbs",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "SRE/DevOps roles speak in SLOs and MTTR. This template leads with a categorized infra Skills block and demands a reliability or automation number on each Experience bullet."
+  },
+  {
+    "template_id": "TPL_US_018",
+    "source": "internal",
+    "job_family": "Design",
+    "role": "Product Designer (UX)",
+    "level_hint": "Mid / L4 [3-6 yrs]",
+    "layout_type": "single_column_ats",
+    "section_order": [
+      "Contact",
+      "Summary",
+      "Skills",
+      "Experience",
+      "Projects",
+      "Education"
+    ],
+    "per_section_rules": {
+      "Contact": "Name · City, ST · email · phone · LinkedIn · Portfolio URL. The portfolio link is mandatory for design roles; put it on the contact line.",
+      "Summary": "Two or three lines: years in product design, the surfaces you've owned (web, mobile, B2B), and a headline metric a design moved.",
+      "Skills": "Categories: Design (interaction design, UX, information architecture), Tools (Figma, prototyping, design systems), Research (usability testing, user research, journey mapping), Concepts (accessibility, data-informed design).",
+      "Experience": "Reverse-chronological. Each bullet tells problem → research → design → outcome, closing with a metric (conversion, task success, retention, usability).",
+      "Projects": "Case studies with links. Each should state the problem, your role, and the measured result — not just screenshots.",
+      "Education": "Degree, school, year on one line."
+    },
+    "bullet_formula": "Action verb (past tense) + what + how/tools + quantified result",
+    "keyword_strategy": "Match the JD's design tokens (Figma, design system, usability testing, accessibility, user research). Tie each to a research method and an outcome so the resume reads as impact, not tools.",
+    "anti_patterns": [
+      "portfolio of screens with no problem or outcome stated",
+      "no quantified impact (conversion, engagement, usability missing)",
+      "\"made it pretty\" framing with no research or rationale",
+      "missing portfolio link",
+      "multi-column or table layout that breaks ATS parsing"
+    ],
+    "role_summary": "Product Design roles screen for the problem-to-outcome story and a portfolio. This template requires a portfolio link on the contact line and a moved metric on each Experience bullet."
+  }
+]

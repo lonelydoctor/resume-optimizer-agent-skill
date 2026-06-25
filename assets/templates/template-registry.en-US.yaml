@@ -1,0 +1,1008 @@
+# ===========================================================================
+# US-Tech template registry (English) — non-destructive companion to the
+# Chinese template-registry.yaml. Same schema, US-market content.
+# ---------------------------------------------------------------------------
+# Lightweight provenance fields on every entry:
+#   depth:         deep     = curated playbook with rich must_have_metrics,
+#                             multiple keyword_clusters, role-specific
+#                             anti_patterns and rewrite_tone.
+#                  skeleton = level/role variant that reuses the family's
+#                             playbook; metrics and keyword_clusters are
+#                             trimmed and several entries share a common set
+#                             of anti_patterns. Still drives a rewrite, but
+#                             pair with the JD and template-samples.en-US.json
+#                             for depth.
+#   confidence:    high / medium — how closely the entry reflects real US
+#                             2025-2026 tech hiring standards.
+#   last_reviewed: date the entry was last checked by a human (YYYY-MM-DD).
+#
+# Coverage: 16 role families across SWE, Data, Product, Eng Management, and
+# adjacent (DevOps/SRE, Security, UX). Level variants use US leveling cues
+# (new-grad/L3, mid/L4, senior/L5, staff/L6) where they change the resume.
+# Namespaced TPL_US_xxx so it never collides with the Chinese TPL_xxx set.
+# Quality over quantity: fewer entries than the CN file, each US-authentic.
+# ===========================================================================
+
+# --- SWE: Backend -----------------------------------------------------------
+- template_code: TPL_US_001
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_backend_swe
+  industry_name: Software Engineering
+  role_family: Backend Engineer
+  recommended_layouts:
+  - single_column_ats
+  - skills_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - p99 latency reduction (ms)
+  - QPS / throughput handled
+  - SLA / uptime (e.g. 99.95%)
+  - infra cost reduction (%/$)
+  - incident MTTR
+  - error rate reduction
+  - data volume processed
+  - service / endpoint count owned
+  keyword_clusters:
+  - - Go
+    - Java
+    - Python
+    - C++
+    - Kotlin
+    - Rust
+  - - microservices
+    - distributed systems
+    - REST
+    - gRPC
+    - event-driven
+    - message queue
+    - Kafka
+  - - PostgreSQL
+    - MySQL
+    - Redis
+    - DynamoDB
+    - caching
+    - sharding
+    - indexing
+  - - AWS
+    - Kubernetes
+    - Docker
+    - CI/CD
+    - observability
+    - system design
+  anti_patterns:
+  - responsibilities copied from the JD with no ownership
+  - no quantified impact (latency, scale, cost left out)
+  - buzzword soup without scope or system context
+  - passive voice and weak verbs ("responsible for", "helped with")
+  - lists languages but never shows what was built or why
+  - multi-column or table layout that breaks ATS parsing
+  - conflates team accomplishments with individual contribution
+  rewrite_tone: Concrete and outcome-driven. Lead each bullet with a strong past-tense verb, name the system and scale, and close with a measured result (latency, throughput, cost, or reliability).
+- template_code: TPL_US_002
+  depth: skeleton
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_backend_swe_newgrad
+  industry_name: Software Engineering
+  role_family: Backend Engineer (New Grad / L3)
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Projects
+  - Experience
+  - Education
+  must_have_metrics:
+  - latency / response time improvement
+  - users or requests served
+  - test coverage added
+  - internships / project shipped count
+  keyword_clusters:
+  - - Java
+    - Python
+    - Go
+    - data structures
+    - algorithms
+  - - REST
+    - SQL
+    - Git
+    - unit testing
+    - Docker
+  anti_patterns:
+  - no quantified impact
+  - coursework listed as if it were work experience
+  - passive voice and weak verbs
+  - projects with no link, stack, or outcome
+  - multi-column or table layout that breaks ATS parsing
+  - buzzword soup without scope
+  rewrite_tone: For early-career candidates, lead with internships and substantial projects. Name the stack, state what you built, and quantify whatever you can (users, latency, tests). Keep it to one page.
+- template_code: TPL_US_003
+  depth: skeleton
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_backend_swe_senior
+  industry_name: Software Engineering
+  role_family: Senior / Staff Backend Engineer (L5/L6)
+  recommended_layouts:
+  - single_column_ats
+  - skills_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - p99 latency at scale
+  - QPS / throughput at peak
+  - SLA / uptime owned
+  - infra cost saved ($)
+  - org-wide adoption of systems / platforms built
+  - engineers mentored
+  keyword_clusters:
+  - - distributed systems
+    - system design
+    - scalability
+    - reliability
+    - capacity planning
+  - - microservices
+    - gRPC
+    - Kafka
+    - service mesh
+    - multi-region
+  - - technical leadership
+    - cross-team
+    - architecture
+    - on-call
+    - incident response
+  anti_patterns:
+  - reads like a mid-level resume with no scope or leadership
+  - no quantified impact at the org or platform level
+  - lists technologies without the design decisions behind them
+  - passive voice and weak verbs
+  - takes sole credit for team or org outcomes
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Emphasize scope, ambiguity owned, and technical leadership. Show systems adopted beyond your team, hard trade-offs made, and the business or reliability impact at scale.
+
+# --- SWE: Frontend ----------------------------------------------------------
+- template_code: TPL_US_004
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_frontend_swe
+  industry_name: Software Engineering
+  role_family: Frontend Engineer
+  recommended_layouts:
+  - single_column_ats
+  - skills_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - Core Web Vitals (LCP / INP / CLS)
+  - bundle size reduction (KB)
+  - page load / TTI improvement
+  - conversion or engagement lift (A/B)
+  - accessibility (WCAG) compliance
+  - render performance (FPS / re-renders)
+  keyword_clusters:
+  - - TypeScript
+    - JavaScript
+    - React
+    - Next.js
+    - Vue
+    - HTML
+    - CSS
+  - - state management
+    - Redux
+    - component library
+    - design system
+    - SSR
+    - hydration
+  - - Webpack
+    - Vite
+    - performance optimization
+    - accessibility
+    - a11y
+    - responsive
+  - - Jest
+    - Playwright
+    - Cypress
+    - CI/CD
+    - Storybook
+    - GraphQL
+  anti_patterns:
+  - responsibilities copied from the JD with no ownership
+  - no quantified impact (Web Vitals, conversion, bundle size missing)
+  - '"pixel-pushing" framing with no engineering depth'
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Tie UI work to user-facing metrics. Pair each feature with a performance, accessibility, or conversion outcome, and name the framework and pattern used.
+
+# --- SWE: Full-Stack --------------------------------------------------------
+- template_code: TPL_US_005
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_fullstack_swe
+  industry_name: Software Engineering
+  role_family: Full-Stack Engineer
+  recommended_layouts:
+  - single_column_ats
+  - skills_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - feature delivery / shipped count
+  - latency improvement (front and back)
+  - conversion or engagement lift
+  - users / DAU served
+  - uptime / reliability
+  - infra or build-time cost saved
+  keyword_clusters:
+  - - TypeScript
+    - JavaScript
+    - Python
+    - Go
+    - Node.js
+    - React
+    - Next.js
+  - - REST
+    - GraphQL
+    - PostgreSQL
+    - Redis
+    - API design
+    - microservices
+  - - AWS
+    - Docker
+    - Kubernetes
+    - CI/CD
+    - serverless
+    - observability
+  - - system design
+    - end-to-end ownership
+    - A/B testing
+    - feature flags
+  anti_patterns:
+  - jack-of-all-trades framing with no depth on either end
+  - no quantified impact
+  - responsibilities copied from the JD with no ownership
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Show end-to-end ownership of a feature taken from API to UI to ship. Quantify both sides (backend latency, frontend engagement) and emphasize autonomy.
+
+# --- SWE: Mobile (iOS / Android) -------------------------------------------
+- template_code: TPL_US_006
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_mobile_swe
+  industry_name: Software Engineering
+  role_family: Mobile Engineer (iOS / Android)
+  recommended_layouts:
+  - single_column_ats
+  - skills_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - crash-free session rate
+  - app launch / cold-start time
+  - app store rating
+  - DAU / MAU of shipped app
+  - app size reduction (MB)
+  - frame rate / scroll performance
+  keyword_clusters:
+  - - Swift
+    - SwiftUI
+    - Kotlin
+    - Jetpack Compose
+    - Objective-C
+    - Java
+  - - UIKit
+    - MVVM
+    - Coroutines
+    - Combine
+    - offline-first
+    - push notifications
+  - - performance optimization
+    - memory management
+    - App Store
+    - Play Store
+    - CI/CD
+  - - unit testing
+    - UI testing
+    - analytics
+    - feature flags
+    - accessibility
+  anti_patterns:
+  - no quantified impact (crash rate, rating, DAU missing)
+  - responsibilities copied from the JD with no ownership
+  - lists SDKs but never the app shipped or its scale
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Anchor on shipped apps and their reach. Quantify stability (crash-free rate), performance (cold start), and adoption (DAU, rating), and name the platform stack.
+
+# --- SWE: Infrastructure / Platform ----------------------------------------
+- template_code: TPL_US_007
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_infra_platform_swe
+  industry_name: Software Engineering
+  role_family: Infrastructure / Platform Engineer
+  recommended_layouts:
+  - single_column_ats
+  - skills_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - infra cost reduction ($/%)
+  - SLA / uptime of platform
+  - build / deploy time reduction
+  - developer productivity (lead time, deploy frequency)
+  - incident MTTR
+  - services / teams onboarded to platform
+  keyword_clusters:
+  - - Go
+    - Python
+    - Kubernetes
+    - Terraform
+    - Helm
+    - Docker
+  - - AWS
+    - GCP
+    - service mesh
+    - Istio
+    - multi-region
+    - autoscaling
+  - - observability
+    - Prometheus
+    - Grafana
+    - distributed tracing
+    - SLO
+    - reliability
+  - - CI/CD
+    - GitOps
+    - ArgoCD
+    - internal platform
+    - developer experience
+  anti_patterns:
+  - no quantified impact (cost, uptime, deploy time missing)
+  - responsibilities copied from the JD with no ownership
+  - tool list with no platform or scale context
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Frame work as leverage — platforms and tooling that made other engineers faster or systems cheaper and more reliable. Quantify cost, uptime, and developer-productivity gains.
+
+# --- SWE: ML Engineer -------------------------------------------------------
+- template_code: TPL_US_008
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_ml_engineer
+  industry_name: Software Engineering
+  role_family: Machine Learning Engineer
+  recommended_layouts:
+  - skills_forward
+  - single_column_ats
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - model AUC / precision / recall / F1
+  - online metric lift (CTR, conversion, revenue)
+  - inference latency (p99)
+  - training cost / time
+  - model / pipeline scale (features, QPS)
+  - offline-to-online lift in A/B test
+  keyword_clusters:
+  - - Python
+    - PyTorch
+    - TensorFlow
+    - scikit-learn
+    - SQL
+  - - feature engineering
+    - model serving
+    - MLOps
+    - model monitoring
+    - A/B testing
+  - - recommendation
+    - ranking
+    - NLP
+    - LLM
+    - embeddings
+    - retrieval
+  - - Spark
+    - Airflow
+    - Kubernetes
+    - distributed training
+    - GPU
+    - vector database
+  anti_patterns:
+  - lists model names without the problem, data, or impact
+  - no quantified impact (offline metrics or online lift missing)
+  - research framing with no production / serving story
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Balance modeling and engineering. Pair offline metrics (AUC, precision) with online lift from an A/B test, and show the model running in production at a stated scale and latency.
+
+# --- Data: Data Scientist ---------------------------------------------------
+- template_code: TPL_US_009
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_data_scientist
+  industry_name: Data
+  role_family: Data Scientist
+  recommended_layouts:
+  - single_column_ats
+  - skills_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - A/B test lift (conversion, retention, revenue)
+  - model accuracy / AUC where modeling is involved
+  - business metric moved ($, %, bps)
+  - experiment / analysis volume
+  - decision influenced (launch / kill)
+  - forecast error reduction
+  keyword_clusters:
+  - - Python
+    - R
+    - SQL
+    - pandas
+    - statistics
+    - hypothesis testing
+  - - A/B testing
+    - experimentation
+    - causal inference
+    - regression
+    - forecasting
+  - - scikit-learn
+    - PyTorch
+    - feature engineering
+    - segmentation
+    - clustering
+  - - Spark
+    - Airflow
+    - dbt
+    - Tableau
+    - dashboards
+    - data storytelling
+  anti_patterns:
+  - analysis with no decision or business outcome attached
+  - no quantified impact (lift, dollars, bps missing)
+  - '"ran a model" with no metric or validation'
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Connect every analysis to a decision and a moved metric. Name the method (experiment, causal inference, model), state the result, and show stakeholders acted on it.
+
+# --- Data: Data Analyst -----------------------------------------------------
+- template_code: TPL_US_010
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_data_analyst
+  industry_name: Data
+  role_family: Data Analyst
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - business metric improved (%, $)
+  - revenue or cost impact of a recommendation
+  - reporting / dashboard adoption
+  - time saved via automation
+  - data accuracy / quality improvement
+  - stakeholders / teams served
+  keyword_clusters:
+  - - SQL
+    - Excel
+    - Python
+    - statistics
+    - data visualization
+  - - Tableau
+    - Looker
+    - Power BI
+    - dashboards
+    - KPI
+    - reporting
+  - - A/B testing
+    - cohort analysis
+    - funnel analysis
+    - segmentation
+  - - dbt
+    - data modeling
+    - stakeholder management
+    - business intelligence
+  anti_patterns:
+  - reports built but no decision or dollar impact shown
+  - no quantified impact
+  - '"pulled data" framing with no analysis or insight'
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Lead with the business question answered and the action it drove. Quantify impact in dollars or percent, and name the SQL and BI tooling used.
+
+# --- Data: Data Engineer ----------------------------------------------------
+- template_code: TPL_US_011
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_data_engineer
+  industry_name: Data
+  role_family: Data Engineer
+  recommended_layouts:
+  - single_column_ats
+  - skills_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - data volume processed (TB/PB, rows/day)
+  - pipeline latency / freshness (SLA)
+  - pipeline cost reduction ($)
+  - data quality / reliability (uptime, null rate)
+  - query performance improvement
+  - tables / datasets / consumers served
+  keyword_clusters:
+  - - Python
+    - SQL
+    - Scala
+    - Spark
+    - Airflow
+    - dbt
+  - - data pipeline
+    - ETL
+    - ELT
+    - streaming
+    - Kafka
+    - batch
+  - - Snowflake
+    - BigQuery
+    - Redshift
+    - data warehouse
+    - data lake
+    - partitioning
+  - - data modeling
+    - data quality
+    - orchestration
+    - AWS
+    - observability
+  anti_patterns:
+  - no quantified impact (volume, freshness, cost missing)
+  - tool list with no pipeline or scale context
+  - responsibilities copied from the JD with no ownership
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Quantify scale and reliability. State data volume, pipeline freshness or SLA, and cost saved, and name the orchestration and warehouse stack.
+
+# --- Product: Product Manager -----------------------------------------------
+- template_code: TPL_US_012
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_product_manager
+  industry_name: Product
+  role_family: Product Manager
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - DAU / MAU growth
+  - retention / churn improvement
+  - conversion lift (A/B)
+  - revenue / GMV impact ($)
+  - adoption of shipped features
+  - NPS / CSAT improvement
+  keyword_clusters:
+  - - product strategy
+    - roadmap
+    - product discovery
+    - prioritization
+    - PRD
+  - - A/B testing
+    - experimentation
+    - metrics
+    - North Star
+    - funnel
+  - - stakeholder management
+    - cross-functional
+    - user research
+    - go-to-market
+  - - SQL
+    - data-informed
+    - 0-to-1
+    - growth
+    - platform
+  anti_patterns:
+  - feature lists with no metric or outcome
+  - takes credit for engineering work instead of product decisions
+  - no quantified impact (DAU, retention, revenue missing)
+  - vague "drove alignment" with no decision or result
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Lead with the user problem and the metric you owned. Show the decision (what you shipped or killed and why) and the outcome, not the activity. Quantify impact and name the experiment.
+- template_code: TPL_US_013
+  depth: skeleton
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_apm
+  industry_name: Product
+  role_family: Associate Product Manager (APM)
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - feature adoption / usage
+  - experiment result (lift or learning)
+  - metric moved on a shipped feature
+  - user research / interviews run
+  keyword_clusters:
+  - - product sense
+    - user research
+    - prioritization
+    - A/B testing
+    - metrics
+  - - SQL
+    - roadmap
+    - cross-functional
+    - PRD
+    - data-informed
+  anti_patterns:
+  - feature lists with no metric or outcome
+  - no quantified impact
+  - '"supported the team" framing with no ownership'
+  - buzzword soup without scope
+  - vague leadership claims with no decision
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Show product instinct and analytical chops on a smaller scope. Even one shipped feature with a clear metric and a user insight beats a long list of activities.
+
+# --- Product: Technical Program Manager (TPM) -------------------------------
+- template_code: TPL_US_014
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_tpm
+  industry_name: Product
+  role_family: Technical Program Manager (TPM)
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - program / launch delivered on time
+  - cross-team dependencies coordinated
+  - cycle time / lead time reduction
+  - scope (teams, engineers, orgs) coordinated
+  - risk / incident reduction
+  - cost or efficiency saved
+  keyword_clusters:
+  - - program management
+    - cross-functional
+    - dependency management
+    - risk management
+    - roadmap
+  - - technical depth
+    - system design
+    - stakeholder management
+    - Agile
+    - Scrum
+  - - launch
+    - execution
+    - status reporting
+    - OKRs
+    - planning
+  - - migration
+    - reliability
+    - data
+    - infrastructure
+    - platform
+  anti_patterns:
+  - status-update framing with no outcome or scope
+  - no quantified impact (timeline, scope, efficiency missing)
+  - reads as non-technical project coordination only
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Show scope and technical credibility. Quantify the program (teams, timeline, dependencies) and the delivery outcome, and make the technical complexity you navigated visible.
+
+# --- Eng Management: Engineering Manager ------------------------------------
+- template_code: TPL_US_015
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_engineering_manager
+  industry_name: Engineering Management
+  role_family: Engineering Manager
+  recommended_layouts:
+  - single_column_ats
+  section_order:
+  - Contact
+  - Summary
+  - Experience
+  - Skills
+  - Projects
+  - Education
+  must_have_metrics:
+  - team size managed / grown
+  - delivery throughput / velocity improvement
+  - retention / attrition of the team
+  - reliability / SLA of owned systems
+  - business or product impact of the team's work
+  - promotions / IC growth enabled
+  keyword_clusters:
+  - - people management
+    - hiring
+    - mentorship
+    - performance management
+    - team building
+  - - technical leadership
+    - architecture
+    - roadmap
+    - execution
+    - delivery
+  - - cross-functional
+    - stakeholder management
+    - on-call
+    - reliability
+    - OKRs
+  - - distributed systems
+    - platform
+    - 1:1s
+    - career growth
+    - org design
+  anti_patterns:
+  - IC accomplishments with no people-leadership signal
+  - no quantified impact (team growth, delivery, retention missing)
+  - '"managed a team" with no scope or outcomes'
+  - vague leadership language with no result
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Balance people, delivery, and technical direction. Quantify team scope, what the team shipped, and how you grew people and reliability. Show outcomes, not management activities.
+
+# --- Adjacent: DevOps / SRE -------------------------------------------------
+- template_code: TPL_US_016
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_devops_sre
+  industry_name: Software Engineering
+  role_family: DevOps / Site Reliability Engineer (SRE)
+  recommended_layouts:
+  - single_column_ats
+  - skills_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - SLA / uptime (e.g. 99.99%)
+  - incident MTTR reduction
+  - deploy frequency / lead time
+  - toil reduction (hours, % automated)
+  - infra cost reduction ($)
+  - error budget / SLO adherence
+  keyword_clusters:
+  - - Kubernetes
+    - Terraform
+    - Docker
+    - Ansible
+    - Helm
+    - Linux
+  - - AWS
+    - GCP
+    - CI/CD
+    - GitOps
+    - autoscaling
+    - multi-region
+  - - observability
+    - Prometheus
+    - Grafana
+    - PagerDuty
+    - SLO
+    - SLI
+    - incident response
+  - - reliability
+    - on-call
+    - chaos engineering
+    - automation
+    - Python
+    - Go
+  anti_patterns:
+  - no quantified impact (uptime, MTTR, cost missing)
+  - tool list with no reliability or scale context
+  - responsibilities copied from the JD with no ownership
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Speak in SLOs, MTTR, and automation. Quantify reliability you owned and toil you removed, and tie incidents to concrete fixes and prevention.
+
+# --- Adjacent: Security Engineer --------------------------------------------
+- template_code: TPL_US_017
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_security_engineer
+  industry_name: Software Engineering
+  role_family: Security Engineer
+  recommended_layouts:
+  - single_column_ats
+  - skills_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - vulnerabilities found / remediated
+  - mean time to remediate (MTTR)
+  - risk / attack surface reduction
+  - security coverage (% services, scans)
+  - incidents prevented / detected
+  - compliance milestones (SOC 2, ISO 27001)
+  keyword_clusters:
+  - - application security
+    - threat modeling
+    - penetration testing
+    - SAST
+    - DAST
+    - vulnerability management
+  - - cloud security
+    - AWS
+    - IAM
+    - Kubernetes
+    - zero trust
+    - encryption
+  - - incident response
+    - detection
+    - SIEM
+    - SOC
+    - forensics
+    - logging
+  - - Python
+    - Go
+    - secure SDLC
+    - compliance
+    - SOC 2
+    - OWASP
+  anti_patterns:
+  - lists tools and certs with no impact or risk reduced
+  - no quantified impact (vulns, MTTR, coverage missing)
+  - responsibilities copied from the JD with no ownership
+  - passive voice and weak verbs
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Frame work as risk reduced. Quantify vulnerabilities remediated, coverage added, and incidents prevented, and show the secure-by-default systems you built.
+
+# --- Adjacent: Product Designer (UX) ----------------------------------------
+- template_code: TPL_US_018
+  depth: deep
+  confidence: high
+  last_reviewed: '2026-06-17'
+  playbook_id: us_product_designer
+  industry_name: Design
+  role_family: Product Designer (UX)
+  recommended_layouts:
+  - single_column_ats
+  - portfolio_forward
+  section_order:
+  - Contact
+  - Summary
+  - Skills
+  - Experience
+  - Projects
+  - Education
+  must_have_metrics:
+  - conversion or task-completion lift (A/B)
+  - engagement / retention improvement
+  - usability score (SUS) or error-rate reduction
+  - adoption of design system / components
+  - research studies run
+  - support tickets / drop-off reduced
+  keyword_clusters:
+  - - product design
+    - UX
+    - interaction design
+    - user research
+    - usability testing
+  - - Figma
+    - prototyping
+    - wireframing
+    - design system
+    - information architecture
+  - - accessibility
+    - a11y
+    - responsive
+    - design thinking
+    - journey mapping
+  - - A/B testing
+    - data-informed design
+    - cross-functional
+    - stakeholder management
+  anti_patterns:
+  - portfolio of screens with no problem or outcome stated
+  - no quantified impact (conversion, engagement, usability missing)
+  - '"made it pretty" framing with no research or rationale'
+  - missing portfolio link
+  - buzzword soup without scope
+  - multi-column or table layout that breaks ATS parsing
+  rewrite_tone: Tell the problem-to-outcome story. Pair each design with the research behind it and the metric it moved (conversion, task success, retention). Always include a portfolio link.
